@@ -1,0 +1,16 @@
+{
+"{0} % muscu": "{0} % GYM",
+"Variante": "Variant",
+"Cycle précédent": "Previous cycle",
+"Cycle suivant": "Next cycle",
+"Cycle {0}": "Cycle {0}",
+"cycle {0}": "cycle {0}",
+"Nouveautés du cycle {0}": "What's new in cycle {0}",
+"Séances renouvelées : mêmes exercices du programme, répartis autrement ou remplacés par leurs variantes. Tes charges de départ reprennent tes records du cycle précédent.": "Sessions renewed: same exercises from the program, rearranged or replaced by their variants. Your starting loads are based on your records from the previous cycle.",
+"Nouveau cycle ! Séances renouvelées.": "New cycle! Sessions renewed.",
+"Dessin d'un mouvement voisin, le geste est proche.": "Drawing of a similar movement, the motion is close.",
+"Charge libre": "Free load",
+"Charge libre × {0}": "Free load × {0}",
+"Heure": "Hour",
+"À": "At"
+}
