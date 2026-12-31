@@ -16,10 +16,10 @@ SLUG={"Barre EZ au front, banc incliné":"skull-crusher","Crunch au sol":"crunch
 "Squat barre ou Smith":"smith-machine-squat","Squat bulgare (par jambe)":"bulgarian-split-squat","Tirage horizontal poulie":"seated-row","Tirage vertical large":"wide-grip-lat-pulldown",
 "Tirage vertical un bras (par bras)":"lat-pulldown","Tractions":"assisted-pull-up","Tractions pronation":"pull-up","Tractions supination":"chin-up","Triceps poulie corde":"rope-tricep-pushdown",
 "Élévation latérale":"lateral-raise","Élévation latérale haltères":"lateral-raise",
-"Hip thrust (barre ou machine)":"none","Presse à cuisses, pieds hauts":"leg-press","Squat gobelet":"bodyweight-squat","Mollets debout machine":"standing-calf-raise",
-"Tirage vertical":"lat-pulldown","Rowing inversé (barre basse)":"inverted-row","Développé épaules haltères":"seated-dumbbell-press","Extension triceps au-dessus de la tête":"none",
-"Soulevé de terre roumain":"none","Presse inclinée, pieds bas":"leg-press","Abduction de hanche à la machine":"none","Cardio : tapis incliné ou rameur":"cardio",
-"Tractions assistées":"assisted-pull-up","Rowing buste penché haltères":"barbell-row","Oiseau buste penché":"bent-over-rear-delt-raise","Curl pupitre haltère":"preacher-curl",
+"Hip thrust (barre ou machine)":"hip-thrust","Presse à cuisses, pieds hauts":"leg-press","Squat à la Smith, pieds devant":"smith-machine-squat","Kickback fessiers à la poulie (par jambe)":"cable-kickback","Mollets debout machine":"standing-calf-raise",
+"Tirage vertical":"lat-pulldown","Rowing inversé (barre basse)":"inverted-row","Développé épaules haltères":"seated-dumbbell-press","Extension triceps au-dessus de la tête":"overhead-tricep-extension",
+"Soulevé de terre roumain":"none","Presse inclinée, pieds bas":"leg-press","Abduction de hanche à la machine":"none","Cardio : tapis incliné":"treadmill-incline-walk","Cardio : escalier":"stair-climber","Cardio : rameur":"rowing",
+"Tractions assistées":"assisted-pull-up","Leg curl assis":"seated-leg-curl","Tirage vertical prise large":"wide-grip-lat-pulldown","Rowing buste penché haltères":"barbell-row","Oiseau buste penché":"bent-over-rear-delt-raise","Curl pupitre haltère":"preacher-curl",
 "Élévations latérales légères":"lateral-raise"}
 used={e["n"] for p in DATA for s in p["S"] for e in s["ex"]}
 assert used<=set(SLUG),used-set(SLUG)
