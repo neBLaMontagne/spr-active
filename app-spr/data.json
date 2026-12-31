@@ -1961,25 +1961,26 @@
 "cue": "Pieds hauts et écartés sur la plateforme pour travailler les fessiers. Descends jusqu'à ce que le bas du dos reste collé au dossier."
 },
 {
-"n": "Squat gobelet",
+"n": "Squat à la Smith, pieds devant",
 "s": 3,
 "a": 10,
 "b": 12,
 "rest": "1 min 30",
 "m": "Quadriceps",
 "wk": [
-"12×11",
-"12×11",
-"12×12",
-"12×12",
-"12×12",
-"14×11",
-"14×12",
-"10×11"
+"30×11",
+"30×11",
+"30×12",
+"30×12",
+"30×12",
+"32,5×11",
+"32,5×12",
+"25×11"
 ],
-"x": [],
-"cue": "Haltère contre la poitrine. Descends en gardant le buste droit, genoux dans l'axe des pieds.",
-"dn": 1
+"x": [
+"Squat gobelet haltère"
+],
+"cue": "La barre est guidée : tu règles les sécurités et tu te concentres sur le mouvement. Pieds un peu devant la barre, dos long, descends en poussant les fesses vers l'arrière."
 },
 {
 "n": "Leg extension",
@@ -2048,26 +2049,48 @@
 "cue": "Poitrine sortie, tire la barre vers le haut de la poitrine en menant avec les coudes."
 },
 {
-"n": "Rowing inversé (barre basse)",
+"n": "Tirage horizontal poulie",
 "s": 3,
-"a": 8,
+"a": 10,
 "b": 12,
 "rest": "1 min 30",
 "m": "Dos",
 "wk": [
-"PDC×9",
-"PDC×10",
-"PDC×10",
-"PDC×11",
-"PDC×12",
-"PDC×12",
-"PDC×12",
-"PDC×9"
+"30×11",
+"30×11",
+"30×12",
+"30×12",
+"30×12",
+"32,5×11",
+"32,5×12",
+"25×11"
 ],
 "x": [
-"Rowing à la poulie, prise neutre"
+"Rowing un bras à l'haltère"
 ],
-"cue": "Allongée sous la barre, corps gainé. Tire la poitrine vers la barre. Plie les genoux pour faciliter.",
+"cue": "Assise, dos long, poitrine sortie. Tire la poignée vers le ventre en serrant les omoplates, reviens lentement sans te pencher en avant."
+},
+{
+"n": "Crunch au sol",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×14",
+"PDC×14",
+"PDC×15",
+"PDC×15",
+"PDC×15",
+"PDC×13"
+],
+"x": [
+"Crunch, jambes sur un banc"
+],
+"cue": "Dos au sol, genoux fléchis. Enroule le haut du corps en soufflant, sans tirer sur la nuque, redescends lentement.",
 "nm": 1
 }
 ]
@@ -2180,6 +2203,29 @@
 "Triceps poulie corde, une série en plus"
 ],
 "cue": "Un haltère tenu à deux mains derrière la tête, coudes serrés."
+},
+{
+"n": "Gainage",
+"s": 3,
+"a": 30,
+"b": 45,
+"rest": "45 s",
+"m": "Abdos",
+"wk": [
+"30 s",
+"30 s",
+"35 s",
+"40 s",
+"40 s",
+"45 s",
+"45 s",
+"30 s"
+],
+"x": [
+"Gainage sur les genoux"
+],
+"cue": "Sur les avant-bras, corps en ligne, fessiers et ventre serrés. Respire normalement, ne creuse pas le dos.",
+"nm": 1
 }
 ]
 },
@@ -2189,26 +2235,67 @@
 "k": "g",
 "ex": [
 {
-"n": "Soulevé de terre roumain",
-"s": 3,
-"a": 8,
+"n": "Cardio : tapis incliné",
+"s": 1,
+"a": 10,
 "b": 10,
-"rest": "2 min",
-"m": "Ischios",
+"rest": "0 s",
+"m": "Cardio",
 "wk": [
-"30×9",
-"30×9",
-"30×10",
-"30×10",
-"30×10",
-"32,5×9",
-"32,5×10",
-"25×9"
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10"
 ],
-"x": [
-"Soulevé de terre haltères"
+"x": [],
+"cue": "Pour t'échauffer avant les jambes. Marche inclinée, pente 8 à 10 %, 5 à 6 km/h, sans t'appuyer sur les barres. Allure modérée : tu peux encore parler.",
+"cardio": 1
+},
+{
+"n": "Cardio : escalier",
+"s": 1,
+"a": 10,
+"b": 10,
+"rest": "0 s",
+"m": "Cardio",
+"wk": [
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10"
 ],
-"cue": "Genoux à peine fléchis, pousse les fesses vers l'arrière, barre contre les jambes. Dos plat."
+"x": [],
+"cue": "Allure confortable, sans t'appuyer sur les barres. Garde le dos droit et regarde devant toi.",
+"cardio": 1
+},
+{
+"n": "Cardio : rameur",
+"s": 1,
+"a": 5,
+"b": 5,
+"rest": "0 s",
+"m": "Cardio",
+"wk": [
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5"
+],
+"x": [],
+"cue": "Allure régulière. Pousse avec les jambes, puis tire avec le dos et les bras. Reste souple.",
+"cardio": 1
 },
 {
 "n": "Presse inclinée, pieds bas",
@@ -2234,26 +2321,26 @@
 "dn": 1
 },
 {
-"n": "Fentes marchées (par jambe)",
+"n": "Kickback fessiers à la poulie (par jambe)",
 "s": 3,
-"a": 10,
-"b": 10,
-"rest": "1 min 30",
+"a": 12,
+"b": 15,
+"rest": "1 min",
 "m": "Fessiers",
 "wk": [
-"8×10",
-"8×10",
-"8×10",
-"8×10",
-"8×10",
-"9×11",
-"9×12",
-"7×11"
+"10×13",
+"10×14",
+"10×14",
+"10×14",
+"10×15",
+"12×13",
+"12×14",
+"8,5×13"
 ],
 "x": [
-"Fentes sur place"
+"Kickback avec un élastique"
 ],
-"cue": "Grand pas, buste légèrement penché pour cibler les fessiers. Pousse dans le talon avant."
+"cue": "Sangle à la cheville, mains sur l'appareil. Pousse la jambe en arrière en serrant la fesse, sans cambrer le dos, reviens lentement."
 },
 {
 "n": "Leg curl",
@@ -2274,6 +2361,48 @@
 ],
 "x": [],
 "cue": "Hanches collées au banc, descends lentement en 3 secondes."
+},
+{
+"n": "Leg curl assis",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Ischios",
+"wk": [
+"25×11",
+"25×11",
+"25×12",
+"25×12",
+"25×12",
+"27,5×11",
+"27,5×12",
+"21×11"
+],
+"x": [
+"Leg curl couché"
+],
+"cue": "Dos calé, coussin bien réglé au-dessus des chevilles. Fléchis les jambes sans à-coup, reviens lentement."
+},
+{
+"n": "Mollets assis machine",
+"s": 3,
+"a": 15,
+"b": 15,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"20×15",
+"20×15",
+"20×15",
+"20×15",
+"20×15",
+"22×16",
+"22×17",
+"17×16"
+],
+"x": [],
+"cue": "Pointe des pieds, amplitude complète, pause en haut."
 },
 {
 "n": "Crunch au sol",
@@ -2297,49 +2426,6 @@
 ],
 "cue": "Dos au sol, genoux fléchis. Enroule le haut du corps en soufflant, sans tirer sur la nuque, redescends lentement.",
 "nm": 1
-},
-{
-"n": "Mollets assis machine",
-"s": 3,
-"a": 15,
-"b": 15,
-"rest": "1 min",
-"m": "Mollets",
-"wk": [
-"20×15",
-"20×15",
-"20×15",
-"20×15",
-"20×15",
-"22×16",
-"22×17",
-"17×16"
-],
-"x": [],
-"cue": "Pointe des pieds, amplitude complète, pause en haut."
-},
-{
-"n": "Cardio : tapis incliné ou rameur",
-"s": 1,
-"a": 10,
-"b": 15,
-"rest": "0 s",
-"m": "Cardio",
-"wk": [
-"PDC×10",
-"PDC×11",
-"PDC×12",
-"PDC×12",
-"PDC×13",
-"PDC×14",
-"PDC×15",
-"PDC×10"
-],
-"x": [
-"Rameur, 10 minutes à allure régulière"
-],
-"cue": "Après la musculation, allure modérée : tu peux encore parler. Tapis : marche inclinée, pente 8 à 10 %, 5 à 6 km/h. Rameur : 10 minutes, allure régulière. La durée est en minutes.",
-"cardio": 1
 }
 ]
 },
@@ -2348,6 +2434,28 @@
 "jour": "Samedi",
 "k": "g",
 "ex": [
+{
+"n": "Tirage vertical prise large",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"30×11",
+"30×11",
+"30×12",
+"30×12",
+"30×12",
+"32,5×11",
+"32,5×12",
+"25×11"
+],
+"x": [
+"Tirage vertical prise neutre"
+],
+"cue": "Assise, cuisses calées. Tire la barre vers le haut de la poitrine, coudes vers le bas, sans te pencher en arrière."
+},
 {
 "n": "Tractions assistées",
 "s": 3,

@@ -18,9 +18,12 @@ from PIL import Image
 Image.open("../icone-spr-active.png").convert("RGB").resize((180,180),Image.LANCZOS).save("web/apple-touch-icon.png")
 json.dump({"name":"SPR Active","short_name":"SPR Active","description":"Suivi d'entraînement : séances, chrono de repos, progression.","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0B0B0C","theme_color":"#0B0B0C","lang":"fr",
  "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open("web/manifest.webmanifest","w",encoding="utf-8"),ensure_ascii=False,indent=1)
+# animations 3D : copiees a cote de la page et gardees hors-ligne
+shutil.copytree("anim","web/anim",dirs_exist_ok=True)
+ANIM="".join(f",'./anim/{a}'" for a in sorted(os.listdir("anim")))
 v=str(int(os.path.getmtime("index.html")))
 open("web/sw.js","w",encoding="utf-8").write(f"""// Hors-ligne : les fichiers de l'appli sont gardés sur le téléphone ; mise à jour quand le réseau revient
-const V='spr-{v}',FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const V='spr-{v}',FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'{ANIM}];
 self.addEventListener('install',e=>{{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))}});
 self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))}});
 self.addEventListener('fetch',e=>{{if(e.request.method!=='GET')return;

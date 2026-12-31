@@ -53,6 +53,9 @@ input,select{font:inherit;color:#fff}
 .fw svg.fig{height:100%;aspect-ratio:1}
 .fw .pl{position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(11,11,12,.75);border:1px solid var(--line);font-size:11.5px;font-weight:700;padding:5px 10px;text-transform:uppercase;letter-spacing:.06em;display:flex;align-items:center;gap:6px}
 .fw .pl::before{content:"";border-left:8px solid #fff;border-block:5px solid transparent}
+/* animation 3D : remplace le dessin des qu'elle joue, le dessin reste en secours */
+.fw.d3{aspect-ratio:10/11}.fw .v3{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;opacity:0}
+.fw.ok3 .v3{opacity:1}.fw.ok3 svg.fig{visibility:hidden}
 .fig use{fill:#fff;opacity:0;animation-duration:var(--dur,2.4s);animation-iteration-count:infinite;animation-timing-function:step-end}
 .fig .a1{animation-name:k1}.fig .a2{animation-name:k2}.fig .a3{animation-name:k3}
 @keyframes k1{0%{opacity:1}25%{opacity:0}}
@@ -148,7 +151,7 @@ select{width:100%;height:46px;background:#1b0b0e;border:1.5px solid var(--line);
 #md{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.82);display:none;align-items:flex-end;justify-content:center}
 #md.on{display:flex}
 #md .bx{background:#120708;border-top:3px solid var(--red);width:min(100%,600px);max-height:94vh;overflow:auto;padding-bottom:calc(16px + var(--safe))}
-#md .fw{aspect-ratio:1/1;max-height:56vh;border:0}
+#md .fw{aspect-ratio:1/1;max-height:56vh;border:0}#md .fw.d3{aspect-ratio:4/5}#md .fw.d3 .v3{object-position:50% 57%}
 #md .eb{padding-top:12px}#md .row{display:flex;gap:6px;margin:10px 0}#md .row button{flex:1;border:1.5px solid var(--line);font-weight:700;font-size:13px;min-height:42px}#md .row [aria-pressed=true]{background:#fff;color:var(--bg);border-color:#fff}
 #md a.yt{display:flex;align-items:center;justify-content:center;min-height:46px;border:1.5px solid var(--red);font-weight:700;color:#fff;text-decoration:none;margin-top:8px;text-transform:uppercase;font-size:13px}
 #md .x{position:sticky;top:0;float:inline-end;z-index:2;width:46px;background:var(--red);font-size:26px;line-height:1;margin:0}
@@ -189,7 +192,7 @@ const wlab=(w,prog)=>'semaine '+CW(w,prog);
 const TESTS={
  m:[['Développé incliné barre','kg',['Pecs']],['Squat barre ou Smith','kg',['Quadriceps','Ischios','Mollets']],['Rowing barre','kg',['Dos']],['Développé militaire Smith','kg',['Épaules','Triceps']],['Curl pupitre EZ','kg',['Biceps']],['Tractions','aide',['Dos','Pecs']],['Crunch banc décliné','reps',['Abdos']]],
  t:[['Tractions pronation','reps',['Dos']],['Dips','reps',['Pecs']],['Pompes classiques','reps',['Pecs','Épaules','Triceps']],['Squat bulgare (par jambe)','reps',['Quadriceps','Mollets']],['Relevés de genoux suspendu','reps',['Abdos']],['Gainage','time',['Abdos']]],
- g:[['Hip thrust (barre ou machine)','kg',['Fessiers','Ischios']],['Presse à cuisses, pieds hauts','kg',['Quadriceps','Mollets']],['Tirage vertical','kg',['Dos']],['Développé épaules haltères','kg',['Épaules','Triceps','Biceps']],['Rowing inversé (barre basse)','reps',['Dos']]],
+ g:[['Hip thrust (barre ou machine)','kg',['Fessiers','Ischios']],['Presse à cuisses, pieds hauts','kg',['Quadriceps','Mollets']],['Tirage vertical','kg',['Dos']],['Développé épaules haltères','kg',['Épaules','Triceps','Biceps']],['Tirage horizontal poulie','kg',['Dos']]],
  h:[['Tractions pronation','reps',['Dos']],['Dips','reps',['Pecs']],['Pompes classiques','reps',['Pecs','Épaules','Triceps']],['Squat','reps',['Quadriceps','Mollets']],['Relevés de genoux suspendu','reps',['Abdos']],['Presse à cuisses','kg',['Quadriceps','Ischios','Mollets']],['Développé incliné, Smith ou haltères','kg',['Pecs','Épaules']],['Tirage horizontal poulie','kg',['Dos']],['Curl pupitre EZ','kg',['Biceps']],['Triceps poulie corde','kg',['Triceps']]]};
 const kindOf=e=>{const c=cell(e.wk[0]);return c.time?'time':c.tag==='aide'?'aide':c.kg!=null?'kg':'reps'};
 const rnK=x=>x<10?rn(x,.5):x<25?Math.round(x):rn(x,2.5);
@@ -254,6 +257,13 @@ const unit=(c,e)=>c.time?null:c.tag==='aide'?'Aide (kg)':c.kg!=null||c.tag==='li
 // ---------- figures animées
 const ICON={none:'<g fill="none" stroke="#EAD8DA" stroke-width="10" stroke-linecap="round" opacity=".6"><path d="M120 256h272M150 190v132M110 215v82M362 190v132M402 215v82"/></g>',cardio:'<g fill="none" stroke="#EAD8DA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".75"><path d="M256 400C150 330 100 280 100 215a75 75 0 0 1 156-28 75 75 0 0 1 156 28c0 65-50 115-156 185z"/><path d="M130 250h70l25-50 45 100 30-50h82"/></g>'};
 const fig=(d,cls='')=>ICON[d]?`<svg class="fig ${cls}" viewBox="0 0 512 512" aria-hidden="true">${ICON[d]}</svg>`:`<svg class="fig ${cls}" viewBox="0 0 512 512" aria-hidden="true"><use class="a1" href="#f-${d}-1"/><use class="a2" href="#f-${d}-2"/><use class="a3" href="#f-${d}-3"/></svg>`;
+// ---------- animations 3D (dossier anim/, une repetition par fichier, lue en boucle)
+const A3D={'incline-bench-press':'developpe_incline_barre','incline-dumbbell-press':'developpe_incline_halteres','dumbbell-bench-press':'developpe_couche_halteres','seated-dumbbell-press':'developpe_halteres_assis','overhead-press':'developpe_militaire_smith','skull-crusher':'barre_front_incline'};
+const fig3=d=>fig(d)+(A3D[d]?`<video class="v3" data-v="${A3D[d]}" muted loop playsinline preload="none" aria-hidden="true"></video>`:'');
+const vUrl={},vGet=n=>vUrl[n]??=fetch('anim/'+n+'.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(b)).catch(()=>{delete vUrl[n];return'anim/'+n+'.mp4'});
+const vPlay=async x=>{if(!x.src){const u=await vGet(x.dataset.v);if(!x.src)x.src=u}if(x.dataset.on&&!x.dataset.stop)x.play().catch(()=>{})};
+const vObs=new IntersectionObserver(l=>l.forEach(({target:x,isIntersecting:i})=>{if(!x.isConnected){x.pause();vObs.unobserve(x);return}if(i){x.dataset.on='1';vPlay(x)}else{delete x.dataset.on;x.pause()}}),{rootMargin:'150px'});
+const vids=root=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;root.querySelectorAll('.v3').forEach(x=>{x.muted=true;x.addEventListener('playing',()=>x.parentNode.classList.add('ok3'),{once:true});vObs.observe(x)})};
 // ---------- comptage
 const doneIn=(si,w=S.week)=>{const s=P(w).S[si];let d=0,t=0;s.ex.forEach((e,ei)=>{const n=nSets(e,w);t+=n;for(let k=0;k<n;k++)if(S.log[key(si,ei,k,w)])d++});return[d,t]};
 // ---------- vues
@@ -264,7 +274,7 @@ function home(){
   <div class="weeks" role="group" aria-label="Semaine">${[0,1,2,3,4,5,6,7].map(i=>`<button data-w="${W0+i}" aria-pressed="${W0+i===S.week}" aria-label="Semaine ${CW(W0+i)}">S${CW(W0+i)}</button>`).join('')}</div>
   ${testBan()}${todayBan()}<div class="phase"><b>Semaine ${CW(S.week)} · ${ph[2]}</b><span>${ph[3]}</span></div>
   <div class="sl">${p.S.map((s,i)=>{const[d,t]=doneIn(i),ok=d===t&&t>0;return`<a class="sc" href="#seance-${i}">${ok?'<span class="ok">Fait</span>':''}<small>${esc(s.jour)}${p.k==='h'?' · '+(s.k==='s'?'street':'salle'):''}</small><h3 class="ti">${esc(s.t)}</h3><p>${s.ex.length} exercices · ${t} séries</p><div class="bar"><i style="width:${t?d/t*100:0}%"></i></div></a>`}).join('')}</div>
-  <p class="hint">Touche une séance, coche chaque série terminée : le repos se lance tout seul.</p>${testCard()}${foot()}`;
+  ${p.id==='g'?'<div class="card"><h3 class="ti" style="font-size:15px">Pour être à l\'aise</h3><p class="alt" style="margin:8px 0 0">Va à la salle aux heures calmes au début (tôt le matin, week-end). Les machines guidées sont un bon départ.</p><p class="alt" style="margin:8px 0 0">Personne ne regarde ce que tu fais : chacun est concentré sur sa séance. Pas besoin d\'être la plus forte de la salle.</p><p class="alt" style="margin:8px 0 0">Commence léger, coche chaque série, et regarde tes charges monter dans Progrès. Une machine est prise ? Chaque exercice a une alternative.</p></div>':''}<p class="hint">Touche une séance, coche chaque série terminée : le repos se lance tout seul.</p>${testCard()}${foot()}`;
   bindSeg();
   v.querySelectorAll('[data-go]').forEach(b=>b.onclick=e=>{e.preventDefault();openRef(b.dataset.go,dayRef(b.dataset.go))});
   v.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{S.week=+b.dataset.w;save();home()});
@@ -277,7 +287,7 @@ const testCard=()=>{const L=S.t[S.prog]||[],t=tOf(S.prog,S.week);
   return`<div class="card"><h3 class="ti">Mon test de départ</h3><p class="alt" style="margin:6px 0 0">${t?'Fait le '+fr(t.d)+' · '+Object.keys(t.v).length+' exercices testés. Charges, répétitions et séries sont calculées d\'après ce test.':'Pas de test : le programme standard est affiché.'}</p><div class="btns"><a class="main" href="#test" style="color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;min-height:46px;font-weight:700">${t?'Refaire le test':'Faire le test'}</a></div></div>`};
 const todayBan=()=>{const t=today(),r=dayRef(t),x=refInfo(r);if(!x)return'';const[d,tt]=(()=>{const o=S.prog;S.prog=x.p;const q=doneIn(x.i,weekOf(t));S.prog=o;return q})();
   return`<a class="ban" href="#seance-${x.i}" data-go="${t}"><small>Aujourd'hui · ${wlab(weekOf(t),x.p)}${d?' · '+d+'/'+tt+' séries':''}</small><b>${esc(x.se.t)}</b></a>`};
-const foot=()=>`<p class="foot"><span>Dessins</span> : <a href="https://github.com/bryllim/workout-guide" target="_blank" rel="noopener">Workout Guide (Bryl Lim)</a>, <a href="https://github.com/everkinetic/data" target="_blank" rel="noopener">Everkinetic</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p><p class="foot" style="margin-top:0">Dessins recolorés et animés. Guide général, pas un avis médical. Arrête si une douleur vive apparaît.</p>`;
+const foot=()=>`<p class="foot"><span>Dessins</span> : <a href="https://github.com/bryllim/workout-guide" target="_blank" rel="noopener">Workout Guide (Bryl Lim)</a>, <a href="https://github.com/everkinetic/data" target="_blank" rel="noopener">Everkinetic</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p><p class="foot" style="margin-top:0"><span>Animations 3D</span> : human-muscle-rig © 2026 Robin Neubauer, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Adapted from <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science, licensed under CC Attribution 4.0 International. <span>Modifié : volumes musculaires, surface, couleurs et animation.</span></p><p class="foot" style="margin-top:0">Dessins recolorés et animés. Guide général, pas un avis médical. Arrête si une douleur vive apparaît.</p>`;
 function session(si){
   const p=P(),s=p.S[si];if(!s)return location.hash='#accueil';
   $('sub').textContent=p.nom+' · '+wlab(S.week);
@@ -286,8 +296,8 @@ function session(si){
   <div class="sprog"><p><span id="pt"></span><span>${phase(w)[3].split('.')[0]}.</span></p><div class="bar"><i id="pb"></i></div></div>
   ${s.ex.map((e,ei)=>{const c=cell(e.wk[wc-1]),n=nSets(e,w),u=unit(c,e);
     const last=lastOf(e.n);
-    return`<article class="ex" id="e${ei}"><button class="fw" data-z="${ei}" aria-label="Agrandir la démonstration : ${esc(e.n)}">${fig(e.d)}${ICON[e.d]?'':'<span class="pl">Démo</span>'}</button>
-    <div class="eb"><h3 class="ti">${esc(e.n)}</h3><div class="meta"><span class="chip r">${esc(e.m)}</span>${e.pz?'<span class="chip">'+(e.pz.ex?'Réglé sur ton test':'Estimé d\'après ton test')+'</span>':''}<span class="chip">${e.cardio?e.a+'-'+e.b+' min':e.s+' × '+(e.a===e.b?e.a:e.a+'-'+e.b)}</span>${e.cardio?'':'<span class="chip">Repos '+esc(e.rest)+'</span>'}</div>
+    return`<article class="ex" id="e${ei}"><button class="fw${A3D[e.d]?' d3':''}" data-z="${ei}" aria-label="Agrandir la démonstration : ${esc(e.n)}">${fig3(e.d)}${ICON[e.d]?'':'<span class="pl">Démo</span>'}</button>
+    <div class="eb"><h3 class="ti">${esc(e.n)}</h3><div class="meta"><span class="chip r">${esc(e.m)}</span>${e.pz?'<span class="chip">'+(e.pz.ex?'Réglé sur ton test':'Estimé d\'après ton test')+'</span>':''}<span class="chip">${e.cardio?(e.a===e.b?e.a:e.a+'-'+e.b)+' min':e.s+' × '+(e.a===e.b?e.a:e.a+'-'+e.b)}</span>${e.cardio?'':'<span class="chip">Repos '+esc(e.rest)+'</span>'}</div>
     <p class="plan">Semaine ${wc} : ${e.cardio?c.reps+' min':esc(planTxt(c))}<span>${e.cardio?'':n<e.s?n+' séries au lieu de '+e.s+' cette semaine':n+' séries'}${c.tag&&c.tag!=='aide'&&c.kg==null?'':''}</span></p>
     ${e.cue?`<details><summary>Technique</summary><p>${esc(e.cue)}</p></details>`:''}
     <div class="sets"><div class="sr hd"><span></span><span>${e.cardio?'—':u||'—'}</span><span>${e.cardio?'Minutes':c.time?'Secondes':'Reps'}</span><span></span></div>
@@ -309,7 +319,7 @@ function session(si){
         r.classList.add('done');ck.setAttribute('aria-pressed','true');beep(660,.08);navigator.vibrate?.(30);if(!e.cardio)startRest(restS(e.rest),e.n)}
       save();upd(si)};
   });
-  v.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>zoom(s.ex[+b.dataset.z]));
+  v.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>zoom(s.ex[+b.dataset.z]));vids(v);
 }
 function lastOf(name){const rs=Object.values(S.log).filter(l=>l.ex===name&&!(l.p===S.prog&&+l.w===S.week));if(!rs.length)return'';
   const d=rs.reduce((m,l)=>l.d>m?l.d:m,'');const r=rs.filter(l=>l.d===d),top=r.reduce((a,b)=>(num(b.kg)||0)>(num(a.kg)||0)?b:a,r[0]);
@@ -317,13 +327,13 @@ function lastOf(name){const rs=Object.values(S.log).filter(l=>l.ex===name&&!(l.p
 function upd(si){const[d,t]=doneIn(si);$('pt').textContent=d+' / '+t+' séries';$('pb').style.width=(t?d/t*100:0)+'%';$('end').classList.toggle('on',d===t&&t>0)}
 // ---------- modale démo
 function zoom(e){
-  const mb=$('mb');mb.innerHTML=`<button class="x" id="mx" aria-label="Fermer">×</button><div class="fw" style="cursor:default">${fig(e.d)}</div><div class="eb"><h3 class="ti">${esc(e.n)}</h3><div class="meta"><span class="chip r">${esc(e.m)}</span></div>
+  const mb=$('mb');mb.innerHTML=`<button class="x" id="mx" aria-label="Fermer">×</button><div class="fw${A3D[e.d]?' d3':''}" style="cursor:default">${fig3(e.d)}</div><div class="eb"><h3 class="ti">${esc(e.n)}</h3><div class="meta"><span class="chip r">${esc(e.m)}</span></div>
   <div class="row" role="group" aria-label="Vitesse"><button data-sp="3.6" aria-pressed="false">Lent</button><button data-sp="2.4" aria-pressed="true">Normal</button><button data-sp="1.4" aria-pressed="false">Rapide</button><button id="mp" aria-pressed="false">Pause</button></div>
-  <p style="color:var(--soft)">${esc(e.cue||'')}</p><p class="alt" style="margin-top:8px">Position de départ, effort, retour : le dessin boucle sur les trois temps du mouvement.${e.dn?' <b>Dessin d\'un mouvement voisin, le geste est proche.</b>':''}</p>
+  <p style="color:var(--soft)">${esc(e.cue||'')}</p><p class="alt" style="margin-top:8px">${A3D[e.d]?'En rouge, les muscles qui travaillent le plus. En orange, ceux qui aident.':'Position de départ, effort, retour : le dessin boucle sur les trois temps du mouvement.'}${e.dn?' <b>Dessin d\'un mouvement voisin, le geste est proche.</b>':''}</p>
   <a class="yt" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(T(e.n.replace(/\(.*\)/,''))+' '+T('Technique'))}">Chercher une vidéo ↗</a></div>`;
-  $('md').classList.add('on');const f=mb.querySelector('.fig');
-  mb.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>{f.style.setProperty('--dur',b.dataset.sp+'s');mb.querySelectorAll('[data-sp]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
-  $('mp').onclick=function(){const on=f.classList.toggle('paused');this.setAttribute('aria-pressed',on);this.textContent=on?'Lecture':'Pause'};
+  $('md').classList.add('on');const f=mb.querySelector('.fig'),x3=mb.querySelector('.v3');vids(mb);
+  mb.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>{f.style.setProperty('--dur',b.dataset.sp+'s');if(x3)x3.playbackRate=x3.defaultPlaybackRate=2.4/b.dataset.sp;mb.querySelectorAll('[data-sp]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  $('mp').onclick=function(){const on=f.classList.toggle('paused');if(x3){if(on){x3.dataset.stop='1';x3.pause()}else{delete x3.dataset.stop;vPlay(x3)}}this.setAttribute('aria-pressed',on);this.textContent=on?'Lecture':'Pause'};
   $('mx').focus()}
 const closeZ=()=>$('md').classList.remove('on');
 $('md').onclick=e=>{if(e.target===$('md'))closeZ()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeZ()});
