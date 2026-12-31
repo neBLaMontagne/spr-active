@@ -13,6 +13,9 @@ with sync_playwright() as p:
     for name,size,pad in [("icon-192.png",192,.14),("icon-512.png",512,.14),("icon-maskable-512.png",512,.22),("apple-touch-icon.png",180,.12)]:
         pg=b.new_page(viewport={"width":size,"height":size});pg.set_content(page(size,pad));pg.screenshot(path="web/"+name);pg.close()
     b.close()
+# logo iPhone : degrade bordeaux et logo complet (source : ../icone-spr-active.png)
+from PIL import Image
+Image.open("../icone-spr-active.png").convert("RGB").resize((180,180),Image.LANCZOS).save("web/apple-touch-icon.png")
 json.dump({"name":"SPR Active","short_name":"SPR Active","description":"Suivi d'entraînement : séances, chrono de repos, progression.","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0B0B0C","theme_color":"#0B0B0C","lang":"fr",
  "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open("web/manifest.webmanifest","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 v=str(int(os.path.getmtime("index.html")))

@@ -1,1 +1,2458 @@
-[{"id": "m", "nom": "100 % muscu", "k": "g", "S": [{"t": "Pecs, biceps, abdos", "jour": "Lundi", "k": "g", "ex": [{"n": "Développé incliné barre", "s": 4, "a": 6, "b": 10, "rest": "2 min 30", "m": "Pecs", "wk": ["50×7", "50×8", "50×8", "50×9", "50×10", "52,5×8", "52,5×9", "45×7"], "x": ["Développé incliné haltères"], "cue": "Banc à 30 degrés environ. Descends vers le haut de la poitrine, sans rebond."}, {"n": "Développé couché haltères", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Pecs", "wk": ["20×9", "20×10", "20×10", "20×11", "20×12", "22×9", "22×10", "18×9"], "x": ["Développé couché machine"], "cue": "Omoplates serrées, pieds au sol. Descends jusqu'à hauteur de poitrine."}, {"n": "Dips buste en avant", "s": 3, "a": 6, "b": 12, "rest": "2 min", "m": "Pecs", "wk": ["aide 15×8", "aide 15×9", "aide 15×10", "aide 15×11", "aide 15×12", "aide 10×9", "aide 10×10", "aide 20×8"], "x": ["Pompes pieds surélevés"], "cue": "Penche le buste, coudes un peu ouverts. Même profondeur que les dips."}, {"n": "Curl spider barre EZ", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Biceps", "wk": ["20×9", "20×10", "20×10", "20×11", "20×12", "22,5×9", "22,5×10", "15×10"], "x": ["Curl haltères, banc incliné"], "cue": "Poitrine sur le banc incliné, bras dans le vide. Coudes fixes."}, {"n": "Crunch banc décliné", "s": 3, "a": 10, "b": 15, "rest": "1 min", "m": "Abdos", "wk": ["PDC×11", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "5×11", "5×12", "PDC×10"], "x": ["Crunch au sol"], "cue": "Enroule le dos en montant. Ne tire pas sur la nuque."}]}, {"t": "Jambes", "jour": "Mardi", "k": "g", "ex": [{"n": "Squat barre ou Smith", "s": 4, "a": 6, "b": 10, "rest": "2 min 30", "m": "Quadriceps", "wk": ["70×7", "70×8", "70×8", "70×9", "70×10", "75×7", "75×8", "60×7"], "x": ["Hack squat"], "cue": "Règle les sécurités. Pieds à plat, dos long, genoux dans l'axe des pieds."}, {"n": "Presse à cuisses", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Quadriceps", "wk": ["120×9", "120×10", "120×10", "120×11", "120×12", "130×9", "130×10", "100×9"], "x": ["Squat gobelet haltère"], "cue": "Le bas du dos reste collé au dossier. Ne verrouille pas les genoux."}, {"n": "Fentes haltères (par jambe)", "s": 2, "a": 8, "b": 12, "rest": "1 min 30", "m": "Quadriceps", "wk": ["10×9", "10×10", "10×10", "10×11", "10×12", "12×9", "12×10", "8×9"], "x": ["Montées sur banc"], "cue": "Grand pas, buste droit. Pousse dans le talon avant."}, {"n": "Leg curl", "s": 3, "a": 10, "b": 15, "rest": "1 min 30", "m": "Ischios", "wk": ["35×11", "35×12", "35×12", "35×13", "35×14", "35×15", "40×10", "30×11"], "x": ["Soulevé roumain haltères"], "cue": "Les hanches ne bougent pas. Freine le retour."}, {"n": "Leg extension", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Quadriceps", "wk": ["40×11", "40×12", "40×12", "40×13", "40×14", "40×15", "45×10", "35×11"], "x": ["Squat bulgare"], "cue": "Marque une seconde de pause jambes tendues."}, {"n": "Mollets debout machine", "s": 3, "a": 10, "b": 15, "rest": "1 min", "m": "Mollets", "wk": ["60×11", "60×12", "60×12", "60×13", "60×14", "60×15", "65×11", "50×11"], "x": ["Mollets à la presse"], "cue": "Descends les talons, puis monte le plus haut possible."}, {"n": "Mollets assis machine", "s": 2, "a": 12, "b": 15, "rest": "1 min", "m": "Mollets", "wk": ["30×12", "30×13", "30×13", "30×14", "30×14", "30×15", "32,5×12", "25×12"], "x": ["Mollets assis, haltère sur la cuisse"], "cue": "Grande amplitude, sans rebond en bas."}]}, {"t": "Dos, biceps", "jour": "Jeudi", "k": "g", "ex": [{"n": "Tractions", "s": 4, "a": 5, "b": 10, "rest": "2 min 30", "m": "Dos", "wk": ["aide 15×6", "aide 15×7", "aide 15×7", "aide 15×8", "aide 15×9", "aide 15×10", "aide 10×7", "aide 20×6"], "x": ["Tirage vertical poulie"], "cue": "À la machine assistée ou libre. Moins il y a d'aide, plus c'est dur."}, {"n": "Rowing barre", "s": 3, "a": 6, "b": 10, "rest": "2 min", "m": "Dos", "wk": ["50×7", "50×8", "50×8", "50×9", "50×10", "55×7", "55×8", "40×8"], "x": ["Rowing machine"], "cue": "Buste penché, dos long. Tire la barre vers le nombril, sans élan."}, {"n": "Tirage vertical large", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Dos", "wk": ["45×9", "45×10", "45×10", "45×11", "45×12", "50×9", "50×10", "40×9"], "x": ["Tractions à la machine assistée"], "cue": "Tire la barre vers le haut de la poitrine. Ne te penche pas en arrière."}, {"n": "Tirage horizontal poulie", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Dos", "wk": ["45×9", "45×10", "45×10", "45×11", "45×12", "50×9", "50×10", "40×9"], "x": ["Rowing haltère un bras"], "cue": "Buste fixe. Serre les omoplates une seconde."}, {"n": "Curl pupitre EZ", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Biceps", "wk": ["20×8", "20×9", "20×9", "20×10", "20×11", "20×12", "22,5×9", "15×10"], "x": ["Curl barre EZ debout"], "cue": "Les bras restent posés. Ne tends pas les coudes brusquement en bas."}, {"n": "Curl marteau haltères", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Biceps", "wk": ["10×10", "10×11", "10×11", "10×12", "10×13", "10×14", "10×15", "8×11"], "x": ["Curl marteau à la corde"], "cue": "Pouces vers le haut, coudes fixes le long du corps."}]}, {"t": "Épaules, triceps, abdos", "jour": "Vendredi", "k": "g", "ex": [{"n": "Développé militaire Smith", "s": 3, "a": 6, "b": 10, "rest": "2 min", "m": "Épaules", "wk": ["40×7", "40×8", "40×8", "40×9", "40×10", "42,5×8", "42,5×9", "35×7"], "x": ["Développé épaules machine"], "cue": "Barre devant le visage. Pousse sans creuser le bas du dos."}, {"n": "Développé haltères assis", "s": 2, "a": 8, "b": 12, "rest": "2 min", "m": "Épaules", "wk": ["12×9", "12×10", "12×10", "12×11", "12×12", "14×8", "14×9", "10×9"], "x": ["Développé militaire barre"], "cue": "Dos contre le dossier. Descends les haltères à hauteur d'oreilles."}, {"n": "Élévation latérale", "s": 3, "a": 12, "b": 15, "rest": "1 min", "m": "Épaules", "wk": ["6×12", "6×13", "6×13", "6×14", "6×14", "6×15", "7×12", "5×12"], "x": ["Latérales poulie ou machine"], "cue": "Monte jusqu'à hauteur d'épaule, coudes un peu pliés."}, {"n": "Oiseau banc incliné", "s": 3, "a": 12, "b": 15, "rest": "1 min", "m": "Épaules", "wk": ["5×12", "5×13", "5×13", "5×14", "5×14", "5×15", "6×12", "4×12"], "x": ["Oiseau machine"], "cue": "Poitrine sur le banc. Écarte les bras sans hausser les épaules."}, {"n": "Triceps poulie corde", "s": 3, "a": 10, "b": 15, "rest": "1 min 30", "m": "Triceps", "wk": ["20×11", "20×12", "20×12", "20×13", "20×14", "20×15", "22,5×11", "15×12"], "x": ["Extension haltère au-dessus de la tête"], "cue": "Écarte la corde en bas et marque la pause."}, {"n": "Barre EZ au front, banc incliné", "s": 2, "a": 8, "b": 12, "rest": "1 min 30", "m": "Triceps", "wk": ["20×8", "20×9", "20×9", "20×10", "20×11", "20×12", "22,5×8", "15×9"], "x": ["Extension triceps poulie, barre"], "cue": "Coudes pointés vers le plafond. Descends lentement derrière le front."}, {"n": "Crunch banc décliné", "s": 3, "a": 10, "b": 15, "rest": "1 min", "m": "Abdos", "wk": ["PDC×11", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "5×11", "5×12", "PDC×10"], "x": ["Crunch au sol"], "cue": "Enroule le dos en montant. Ne tire pas sur la nuque."}]}, {"t": "Corps entier", "jour": "Samedi", "k": "g", "ex": [{"n": "Presse à cuisses", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Quadriceps", "wk": ["110×10", "110×11", "110×11", "110×12", "120×9", "120×10", "120×11", "90×10"], "x": ["Squat gobelet haltère"], "cue": "Le bas du dos reste collé au dossier. Ne verrouille pas les genoux."}, {"n": "Développé couché haltères", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Pecs", "wk": ["20×9", "20×10", "20×10", "20×11", "20×12", "22×9", "22×10", "18×9"], "x": ["Développé couché machine"], "cue": "Omoplates serrées, pieds au sol. Descends jusqu'à hauteur de poitrine."}, {"n": "Tirage horizontal poulie", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Dos", "wk": ["45×9", "45×10", "45×10", "45×11", "45×12", "50×9", "50×10", "40×9"], "x": ["Rowing haltère un bras"], "cue": "Buste fixe. Serre les omoplates une seconde."}, {"n": "Développé militaire Smith", "s": 3, "a": 10, "b": 10, "rest": "2 min", "m": "Épaules", "wk": ["32,5×10", "32,5×10", "35×10", "35×10", "35×10", "37,5×10", "37,5×10", "30×10"], "x": ["Développé épaules machine"], "cue": "Barre devant le visage. Pousse sans creuser le bas du dos."}, {"n": "Crunch banc décliné", "s": 3, "a": 12, "b": 15, "rest": "1 min", "m": "Abdos", "wk": ["PDC×12", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "5×12", "5×13", "PDC×12"], "x": ["Crunch au sol"], "cue": "Enroule le dos en montant. Ne tire pas sur la nuque."}, {"n": "Curl marteau haltères", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Biceps", "wk": ["10×10", "10×11", "10×11", "10×12", "10×13", "10×14", "10×15", "8×11"], "x": ["Curl marteau à la corde"], "cue": "Pouces vers le haut, coudes fixes le long du corps."}, {"n": "Triceps poulie corde", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Triceps", "wk": ["20×11", "20×12", "20×12", "20×13", "20×14", "20×15", "22,5×11", "15×12"], "x": ["Extension haltère au-dessus de la tête"], "cue": "Écarte la corde en bas et marque la pause."}]}]}, {"id": "t", "nom": "100 % street", "k": "s", "S": [{"t": "Corps entier 1", "jour": "Lundi", "k": "s", "ex": [{"n": "Tractions pronation", "s": 4, "a": 4, "b": 8, "rest": "2 min 30", "m": "Dos", "wk": ["PDC×4", "PDC×4", "PDC×4", "PDC×5", "PDC×5", "PDC×6", "PDC×6", "PDC×4"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."}, {"n": "Dips", "s": 4, "a": 5, "b": 10, "rest": "2 min 30", "m": "Pecs", "wk": ["PDC×5", "PDC×6", "PDC×6", "PDC×7", "PDC×7", "PDC×8", "PDC×8", "PDC×5"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."}, {"n": "Squat bulgare (par jambe)", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Quadriceps", "wk": ["PDC×10", "PDC×11", "PDC×11", "PDC×12", "lent×8", "lent×9", "lent×10", "PDC×8"], "x": ["Fentes sur place", "Descente 3 s"], "cue": "Pied arrière sur le banc. Descends droit, le talon avant reste au sol."}, {"n": "Rowing australien", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Dos", "wk": ["PDC×9", "PDC×10", "PDC×10", "PDC×11", "PDC×12", "surélevé×8", "surélevé×9", "PDC×8"], "x": ["Barre plus haute", "Pieds surélevés"], "cue": "Corps droit comme une planche. Amène la poitrine à la barre."}, {"n": "Pompes classiques", "s": 3, "a": 10, "b": 20, "rest": "1 min 30", "m": "Pecs", "wk": ["PDC×11", "PDC×12", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×10"], "x": ["Mains surélevées", "Pieds surélevés"], "cue": "Fesses serrées, coudes à 45 degrés du corps. La poitrine frôle le sol."}, {"n": "Relevés de genoux suspendu", "s": 3, "a": 8, "b": 12, "rest": "1 min", "m": "Abdos", "wk": ["PDC×8", "PDC×9", "PDC×9", "PDC×10", "PDC×11", "PDC×11", "PDC×12", "PDC×8"], "x": ["Allongé au sol", "Jambes tendues"], "cue": "Monte sans élan. Enroule le bassin en haut."}]}, {"t": "Corps entier 2", "jour": "Mercredi", "k": "s", "ex": [{"n": "Pompes piquées", "s": 3, "a": 6, "b": 10, "rest": "2 min", "m": "Épaules", "wk": ["PDC×6", "PDC×7", "PDC×7", "PDC×8", "PDC×8", "PDC×9", "PDC×10", "PDC×6"], "x": ["Mains sur un banc", "Pieds surélevés"], "cue": "Fesses hautes, corps en V à l'envers. Descends la tête un peu devant les mains."}, {"n": "Tractions supination", "s": 3, "a": 4, "b": 8, "rest": "2 min 30", "m": "Dos", "wk": ["PDC×5", "PDC×5", "PDC×5", "PDC×6", "PDC×6", "PDC×7", "PDC×8", "PDC×4"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Paumes vers toi, mains à largeur d'épaules. Descends bras presque tendus."}, {"n": "Fentes marchées (par jambe)", "s": 4, "a": 10, "b": 15, "rest": "1 min 30", "m": "Quadriceps", "wk": ["PDC×11", "PDC×12", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "lent×10", "PDC×10"], "x": ["Fentes arrière", "Descente 3 s"], "cue": "Avance d'un grand pas. Le genou arrière frôle le sol, buste droit."}, {"n": "Pompes larges", "s": 3, "a": 8, "b": 15, "rest": "1 min 30", "m": "Pecs", "wk": ["PDC×10", "PDC×11", "PDC×11", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "PDC×8"], "x": ["Mains surélevées", "Descente 3 s"], "cue": "Mains plus larges que les épaules. Descends lentement, corps gainé."}, {"n": "Mollets une jambe, sur marche", "s": 3, "a": 12, "b": 20, "rest": "1 min", "m": "Mollets", "wk": ["PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×17", "PDC×18", "PDC×19", "PDC×12"], "x": ["Deux jambes", "Plus de reps"], "cue": "Descends le talon sous la marche, puis monte le plus haut possible."}, {"n": "Gainage", "s": 3, "a": 20, "b": 45, "rest": "1 min", "m": "Abdos", "wk": ["35 s", "35 s", "40 s", "40 s", "45 s", "45 s", "45 s", "30 s"], "x": ["Sur les genoux", "Bras plus avancés"], "cue": "Coudes sous les épaules, fesses serrées. Arrête dès que le dos se creuse."}]}, {"t": "Corps entier 3", "jour": "Vendredi", "k": "s", "ex": [{"n": "Dips", "s": 3, "a": 5, "b": 10, "rest": "2 min 30", "m": "Pecs", "wk": ["PDC×5", "PDC×6", "PDC×6", "PDC×7", "PDC×7", "PDC×8", "PDC×8", "PDC×5"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."}, {"n": "Tractions pronation", "s": 3, "a": 4, "b": 8, "rest": "2 min 30", "m": "Dos", "wk": ["PDC×4", "PDC×4", "PDC×4", "PDC×5", "PDC×5", "PDC×6", "PDC×6", "PDC×4"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."}, {"n": "Montées sur banc (par jambe)", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Quadriceps", "wk": ["PDC×9", "PDC×10", "PDC×10", "PDC×11", "PDC×12", "lent×8", "lent×9", "PDC×8"], "x": ["Banc plus bas", "Descente 3 s"], "cue": "Pousse dans la jambe du haut. Ne rebondis pas avec celle du bas."}, {"n": "Squat", "s": 3, "a": 15, "b": 25, "rest": "1 min 30", "m": "Quadriceps", "wk": ["lent×15", "lent×16", "lent×17", "lent×18", "lent×19", "lent×20", "lent×21", "lent×15"], "x": ["S'asseoir sur un banc", "Descente 3 s, puis pause en bas"], "cue": "Pieds à plat, genoux dans l'axe des pieds. Dos long du début à la fin."}, {"n": "Crunch au sol", "s": 3, "a": 12, "b": 20, "rest": "1 min", "m": "Abdos", "wk": ["PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×17", "PDC×18", "PDC×19", "PDC×12"], "x": ["Amplitude réduite", "Plus de reps"], "cue": "Décolle seulement les épaules. Souffle en montant."}]}, {"t": "Corps entier léger", "jour": "Dimanche", "k": "s", "ex": [{"n": "Rowing australien", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Dos", "wk": ["PDC×9", "PDC×10", "PDC×10", "PDC×11", "PDC×12", "surélevé×8", "surélevé×9", "PDC×8"], "x": ["Barre plus haute", "Pieds surélevés"], "cue": "Corps droit comme une planche. Amène la poitrine à la barre."}, {"n": "Pompes classiques", "s": 3, "a": 10, "b": 20, "rest": "1 min 30", "m": "Pecs", "wk": ["PDC×11", "PDC×12", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×10"], "x": ["Mains surélevées", "Pieds surélevés"], "cue": "Fesses serrées, coudes à 45 degrés du corps. La poitrine frôle le sol."}, {"n": "Pompes serrées", "s": 3, "a": 8, "b": 15, "rest": "1 min 30", "m": "Triceps", "wk": ["PDC×8", "PDC×9", "PDC×9", "PDC×10", "PDC×11", "PDC×12", "PDC×13", "PDC×8"], "x": ["Sur les genoux", "Pieds surélevés"], "cue": "Mains sous les épaules, coudes près du corps."}, {"n": "Mollets une jambe, sur marche", "s": 3, "a": 12, "b": 20, "rest": "1 min", "m": "Mollets", "wk": ["PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×17", "PDC×18", "PDC×19", "PDC×12"], "x": ["Deux jambes", "Plus de reps"], "cue": "Descends le talon sous la marche, puis monte le plus haut possible."}, {"n": "Gainage", "s": 2, "a": 20, "b": 45, "rest": "1 min", "m": "Abdos", "wk": ["35 s", "35 s", "40 s", "40 s", "45 s", "45 s", "45 s", "30 s"], "x": ["Sur les genoux", "Bras plus avancés"], "cue": "Coudes sous les épaules, fesses serrées. Arrête dès que le dos se creuse."}, {"n": "Gainage latéral (par côté)", "s": 2, "a": 20, "b": 40, "rest": "45 s", "m": "Abdos", "wk": ["25 s", "30 s", "30 s", "35 s", "35 s", "40 s", "40 s", "20 s"], "x": ["Genoux pliés", "Jambe levée"], "cue": "Coude sous l'épaule. Garde les hanches hautes."}]}]}, {"id": "h", "nom": "Hybride", "k": "h", "S": [{"t": "Corps complet 1", "jour": "Lundi", "k": "s", "ex": [{"n": "Tractions pronation", "s": 4, "a": 4, "b": 8, "rest": "2 min 30", "m": "Dos", "wk": ["PDC×4", "PDC×4", "PDC×4", "PDC×5", "PDC×5", "PDC×6", "PDC×6", "PDC×4"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."}, {"n": "Dips", "s": 4, "a": 5, "b": 10, "rest": "2 min 30", "m": "Pecs", "wk": ["PDC×5", "PDC×6", "PDC×6", "PDC×7", "PDC×7", "PDC×8", "PDC×8", "PDC×5"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."}, {"n": "Squat", "s": 3, "a": 15, "b": 25, "rest": "1 min 30", "m": "Quadriceps", "wk": ["lent×15", "lent×16", "lent×17", "lent×18", "lent×19", "lent×20", "lent×21", "lent×15"], "x": ["S'asseoir sur un banc", "Descente 3 s, puis pause en bas"], "cue": "Pieds à plat, genoux dans l'axe des pieds. Dos long du début à la fin."}, {"n": "Rowing australien", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Dos", "wk": ["PDC×9", "PDC×10", "PDC×10", "PDC×11", "PDC×12", "surélevé×8", "surélevé×9", "PDC×8"], "x": ["Barre plus haute", "Pieds surélevés"], "cue": "Corps droit comme une planche. Amène la poitrine à la barre."}, {"n": "Pompes classiques", "s": 2, "a": 10, "b": 20, "rest": "1 min 30", "m": "Pecs", "wk": ["PDC×11", "PDC×12", "PDC×12", "PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×10"], "x": ["Mains surélevées", "Pieds surélevés"], "cue": "Fesses serrées, coudes à 45 degrés du corps. La poitrine frôle le sol."}, {"n": "Mollets une jambe, sur marche", "s": 2, "a": 12, "b": 20, "rest": "1 min", "m": "Mollets", "wk": ["PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×17", "PDC×18", "PDC×19", "PDC×12"], "x": ["Deux jambes", "Plus de reps"], "cue": "Descends le talon sous la marche, puis monte le plus haut possible."}, {"n": "Relevés de genoux suspendu", "s": 3, "a": 8, "b": 12, "rest": "1 min", "m": "Abdos", "wk": ["PDC×8", "PDC×9", "PDC×9", "PDC×10", "PDC×11", "PDC×11", "PDC×12", "PDC×8"], "x": ["Allongé au sol", "Jambes tendues"], "cue": "Monte sans élan. Enroule le bassin en haut."}]}, {"t": "Jambes et bras", "jour": "Mardi", "k": "g", "ex": [{"n": "Presse à cuisses", "s": 2, "a": 10, "b": 15, "rest": "2 min", "m": "Quadriceps", "wk": ["100×10", "100×11", "100×12", "100×12", "100×13", "100×14", "100×15", "80×10"], "x": ["Hack squat"], "cue": "Le bas du dos reste collé au dossier. Ne verrouille pas les genoux."}, {"n": "Leg curl", "s": 3, "a": 10, "b": 15, "rest": "1 min 30", "m": "Ischios", "wk": ["30×11", "30×12", "30×12", "30×13", "30×14", "30×15", "35×10", "25×11"], "x": ["Soulevé roumain haltères"], "cue": "Les hanches ne bougent pas. Freine le retour."}, {"n": "Leg extension", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Quadriceps", "wk": ["35×11", "35×12", "35×12", "35×13", "35×14", "35×15", "40×10", "30×11"], "x": ["Fentes haltères"], "cue": "Marque une seconde de pause jambes tendues."}, {"n": "Mollets assis machine", "s": 2, "a": 12, "b": 15, "rest": "1 min", "m": "Mollets", "wk": ["30×12", "30×13", "30×13", "30×14", "30×14", "30×15", "32,5×12", "25×12"], "x": ["Mollets à la presse"], "cue": "Grande amplitude, sans rebond en bas."}, {"n": "Curl pupitre EZ", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Biceps", "wk": ["17,5×10", "17,5×11", "17,5×11", "17,5×12", "17,5×13", "17,5×14", "17,5×15", "12,5×10"], "x": ["Curl barre EZ debout"], "cue": "Les bras restent posés. Ne tends pas les coudes brusquement en bas."}, {"n": "Curl marteau haltères", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Biceps", "wk": ["8×11", "8×12", "8×12", "8×13", "8×14", "8×15", "10×10", "6×11"], "x": ["Curl marteau à la corde"], "cue": "Pouces vers le haut, coudes fixes le long du corps."}, {"n": "Extension triceps poulie, barre", "s": 2, "a": 10, "b": 15, "rest": "1 min 30", "m": "Triceps", "wk": ["20×11", "20×12", "20×12", "20×13", "20×14", "20×15", "22,5×11", "15×11"], "x": ["Barre EZ au front"], "cue": "Coudes collés au corps. Seuls les avant-bras bougent."}, {"n": "Triceps poulie corde", "s": 2, "a": 12, "b": 15, "rest": "1 min", "m": "Triceps", "wk": ["15×12", "15×13", "15×13", "15×14", "15×14", "15×15", "17,5×12", "12,5×12"], "x": ["Extension haltère au-dessus de la tête"], "cue": "Écarte la corde en bas et marque la pause."}]}, {"t": "Corps complet 2", "jour": "Jeudi", "k": "s", "ex": [{"n": "Dips", "s": 3, "a": 5, "b": 10, "rest": "2 min 30", "m": "Pecs", "wk": ["PDC×5", "PDC×6", "PDC×6", "PDC×7", "PDC×7", "PDC×8", "PDC×8", "PDC×5"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."}, {"n": "Tractions pronation", "s": 3, "a": 4, "b": 8, "rest": "2 min 30", "m": "Dos", "wk": ["PDC×4", "PDC×4", "PDC×4", "PDC×5", "PDC×5", "PDC×6", "PDC×6", "PDC×4"], "x": ["Descentes lentes seules", "Descente 3 s"], "cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."}, {"n": "Montées sur banc (par jambe)", "s": 3, "a": 8, "b": 12, "rest": "1 min 30", "m": "Quadriceps", "wk": ["PDC×9", "PDC×10", "PDC×10", "PDC×11", "PDC×12", "lent×8", "lent×9", "PDC×8"], "x": ["Banc plus bas", "Descente 3 s"], "cue": "Pousse dans la jambe du haut. Ne rebondis pas avec celle du bas."}, {"n": "Squat bulgare (par jambe)", "s": 3, "a": 8, "b": 12, "rest": "2 min", "m": "Quadriceps", "wk": ["PDC×10", "PDC×11", "PDC×11", "PDC×12", "lent×8", "lent×9", "lent×10", "PDC×8"], "x": ["Fentes sur place", "Descente 3 s"], "cue": "Pied arrière sur le banc. Descends droit, le talon avant reste au sol."}, {"n": "Crunch au sol", "s": 3, "a": 12, "b": 20, "rest": "1 min", "m": "Abdos", "wk": ["PDC×13", "PDC×14", "PDC×15", "PDC×16", "PDC×17", "PDC×18", "PDC×19", "PDC×12"], "x": ["Amplitude réduite", "Plus de reps"], "cue": "Décolle seulement les épaules. Souffle en montant."}]}, {"t": "Pecs, épaules, dos", "jour": "Samedi", "k": "g", "ex": [{"n": "Développé incliné, Smith ou haltères", "s": 4, "a": 10, "b": 15, "rest": "2 min", "m": "Pecs", "wk": ["16×10", "16×11", "16×11", "16×12", "16×13", "16×14", "16×15", "12×10"], "x": ["Développé incliné machine"], "cue": "Même inclinaison. Omoplates serrées, descends lentement."}, {"n": "Tirage vertical un bras (par bras)", "s": 3, "a": 10, "b": 15, "rest": "1 min 30", "m": "Dos", "wk": ["20×10", "20×11", "20×11", "20×12", "20×13", "20×14", "20×15", "15×10"], "x": ["Rowing haltère un bras"], "cue": "Laisse l'épaule monter, puis tire le coude vers la hanche."}, {"n": "Tirage horizontal poulie", "s": 3, "a": 10, "b": 15, "rest": "1 min 30", "m": "Dos", "wk": ["40×10", "40×11", "40×11", "40×12", "40×13", "40×14", "40×15", "30×10"], "x": ["Rowing machine"], "cue": "Buste fixe. Serre les omoplates une seconde."}, {"n": "Élévation latérale haltères", "s": 4, "a": 12, "b": 15, "rest": "1 min", "m": "Épaules", "wk": ["5×12", "5×13", "5×13", "5×14", "5×14", "5×15", "6×12", "4×12"], "x": ["Latérales poulie ou machine"], "cue": "Monte jusqu'à hauteur d'épaule, coudes un peu pliés."}, {"n": "Oiseau machine", "s": 3, "a": 12, "b": 15, "rest": "1 min", "m": "Épaules", "wk": ["20×12", "20×13", "20×13", "20×14", "20×14", "20×15", "22,5×12", "15×12"], "x": ["Oiseau haltères, banc incliné"], "cue": "Pousse vers l'extérieur avec les coudes, sans hausser les épaules."}]}]}]
+[
+{
+"id": "m",
+"nom": "100 % muscu",
+"k": "g",
+"S": [
+{
+"t": "Pecs, biceps, abdos",
+"jour": "Lundi",
+"k": "g",
+"ex": [
+{
+"n": "Développé incliné barre",
+"s": 4,
+"a": 6,
+"b": 10,
+"rest": "2 min 30",
+"m": "Pecs",
+"wk": [
+"50×7",
+"50×8",
+"50×8",
+"50×9",
+"50×10",
+"52,5×8",
+"52,5×9",
+"45×7"
+],
+"x": [
+"Développé incliné haltères"
+],
+"cue": "Banc à 30 degrés environ. Descends vers le haut de la poitrine, sans rebond."
+},
+{
+"n": "Développé couché haltères",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Pecs",
+"wk": [
+"20×9",
+"20×10",
+"20×10",
+"20×11",
+"20×12",
+"22×9",
+"22×10",
+"18×9"
+],
+"x": [
+"Développé couché machine"
+],
+"cue": "Omoplates serrées, pieds au sol. Descends jusqu'à hauteur de poitrine."
+},
+{
+"n": "Dips buste en avant",
+"s": 3,
+"a": 6,
+"b": 12,
+"rest": "2 min",
+"m": "Pecs",
+"wk": [
+"aide 15×8",
+"aide 15×9",
+"aide 15×10",
+"aide 15×11",
+"aide 15×12",
+"aide 10×9",
+"aide 10×10",
+"aide 20×8"
+],
+"x": [
+"Pompes pieds surélevés"
+],
+"cue": "Penche le buste, coudes un peu ouverts. Même profondeur que les dips."
+},
+{
+"n": "Curl spider barre EZ",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Biceps",
+"wk": [
+"20×9",
+"20×10",
+"20×10",
+"20×11",
+"20×12",
+"22,5×9",
+"22,5×10",
+"15×10"
+],
+"x": [
+"Curl haltères, banc incliné"
+],
+"cue": "Poitrine sur le banc incliné, bras dans le vide. Coudes fixes."
+},
+{
+"n": "Crunch banc décliné",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×11",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"5×11",
+"5×12",
+"PDC×10"
+],
+"x": [
+"Crunch au sol"
+],
+"cue": "Enroule le dos en montant. Ne tire pas sur la nuque."
+}
+]
+},
+{
+"t": "Jambes",
+"jour": "Mardi",
+"k": "g",
+"ex": [
+{
+"n": "Squat barre ou Smith",
+"s": 4,
+"a": 6,
+"b": 10,
+"rest": "2 min 30",
+"m": "Quadriceps",
+"wk": [
+"70×7",
+"70×8",
+"70×8",
+"70×9",
+"70×10",
+"75×7",
+"75×8",
+"60×7"
+],
+"x": [
+"Hack squat"
+],
+"cue": "Règle les sécurités. Pieds à plat, dos long, genoux dans l'axe des pieds."
+},
+{
+"n": "Presse à cuisses",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Quadriceps",
+"wk": [
+"120×9",
+"120×10",
+"120×10",
+"120×11",
+"120×12",
+"130×9",
+"130×10",
+"100×9"
+],
+"x": [
+"Squat gobelet haltère"
+],
+"cue": "Le bas du dos reste collé au dossier. Ne verrouille pas les genoux."
+},
+{
+"n": "Fentes haltères (par jambe)",
+"s": 2,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"10×9",
+"10×10",
+"10×10",
+"10×11",
+"10×12",
+"12×9",
+"12×10",
+"8×9"
+],
+"x": [
+"Montées sur banc"
+],
+"cue": "Grand pas, buste droit. Pousse dans le talon avant."
+},
+{
+"n": "Leg curl",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Ischios",
+"wk": [
+"35×11",
+"35×12",
+"35×12",
+"35×13",
+"35×14",
+"35×15",
+"40×10",
+"30×11"
+],
+"x": [
+"Soulevé roumain haltères"
+],
+"cue": "Les hanches ne bougent pas. Freine le retour."
+},
+{
+"n": "Leg extension",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"40×11",
+"40×12",
+"40×12",
+"40×13",
+"40×14",
+"40×15",
+"45×10",
+"35×11"
+],
+"x": [
+"Squat bulgare"
+],
+"cue": "Marque une seconde de pause jambes tendues."
+},
+{
+"n": "Mollets debout machine",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"60×11",
+"60×12",
+"60×12",
+"60×13",
+"60×14",
+"60×15",
+"65×11",
+"50×11"
+],
+"x": [
+"Mollets à la presse"
+],
+"cue": "Descends les talons, puis monte le plus haut possible."
+},
+{
+"n": "Mollets assis machine",
+"s": 2,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"30×12",
+"30×13",
+"30×13",
+"30×14",
+"30×14",
+"30×15",
+"32,5×12",
+"25×12"
+],
+"x": [
+"Mollets assis, haltère sur la cuisse"
+],
+"cue": "Grande amplitude, sans rebond en bas."
+}
+]
+},
+{
+"t": "Dos, biceps",
+"jour": "Jeudi",
+"k": "g",
+"ex": [
+{
+"n": "Tractions",
+"s": 4,
+"a": 5,
+"b": 10,
+"rest": "2 min 30",
+"m": "Dos",
+"wk": [
+"aide 15×6",
+"aide 15×7",
+"aide 15×7",
+"aide 15×8",
+"aide 15×9",
+"aide 15×10",
+"aide 10×7",
+"aide 20×6"
+],
+"x": [
+"Tirage vertical poulie"
+],
+"cue": "À la machine assistée ou libre. Moins il y a d'aide, plus c'est dur."
+},
+{
+"n": "Rowing barre",
+"s": 3,
+"a": 6,
+"b": 10,
+"rest": "2 min",
+"m": "Dos",
+"wk": [
+"50×7",
+"50×8",
+"50×8",
+"50×9",
+"50×10",
+"55×7",
+"55×8",
+"40×8"
+],
+"x": [
+"Rowing machine"
+],
+"cue": "Buste penché, dos long. Tire la barre vers le nombril, sans élan."
+},
+{
+"n": "Tirage vertical large",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Dos",
+"wk": [
+"45×9",
+"45×10",
+"45×10",
+"45×11",
+"45×12",
+"50×9",
+"50×10",
+"40×9"
+],
+"x": [
+"Tractions à la machine assistée"
+],
+"cue": "Tire la barre vers le haut de la poitrine. Ne te penche pas en arrière."
+},
+{
+"n": "Tirage horizontal poulie",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Dos",
+"wk": [
+"45×9",
+"45×10",
+"45×10",
+"45×11",
+"45×12",
+"50×9",
+"50×10",
+"40×9"
+],
+"x": [
+"Rowing haltère un bras"
+],
+"cue": "Buste fixe. Serre les omoplates une seconde."
+},
+{
+"n": "Curl pupitre EZ",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Biceps",
+"wk": [
+"20×8",
+"20×9",
+"20×9",
+"20×10",
+"20×11",
+"20×12",
+"22,5×9",
+"15×10"
+],
+"x": [
+"Curl barre EZ debout"
+],
+"cue": "Les bras restent posés. Ne tends pas les coudes brusquement en bas."
+},
+{
+"n": "Curl marteau haltères",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Biceps",
+"wk": [
+"10×10",
+"10×11",
+"10×11",
+"10×12",
+"10×13",
+"10×14",
+"10×15",
+"8×11"
+],
+"x": [
+"Curl marteau à la corde"
+],
+"cue": "Pouces vers le haut, coudes fixes le long du corps."
+}
+]
+},
+{
+"t": "Épaules, triceps, abdos",
+"jour": "Vendredi",
+"k": "g",
+"ex": [
+{
+"n": "Développé militaire Smith",
+"s": 3,
+"a": 6,
+"b": 10,
+"rest": "2 min",
+"m": "Épaules",
+"wk": [
+"40×7",
+"40×8",
+"40×8",
+"40×9",
+"40×10",
+"42,5×8",
+"42,5×9",
+"35×7"
+],
+"x": [
+"Développé épaules machine"
+],
+"cue": "Barre devant le visage. Pousse sans creuser le bas du dos."
+},
+{
+"n": "Développé haltères assis",
+"s": 2,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Épaules",
+"wk": [
+"12×9",
+"12×10",
+"12×10",
+"12×11",
+"12×12",
+"14×8",
+"14×9",
+"10×9"
+],
+"x": [
+"Développé militaire barre"
+],
+"cue": "Dos contre le dossier. Descends les haltères à hauteur d'oreilles."
+},
+{
+"n": "Élévation latérale",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Épaules",
+"wk": [
+"6×12",
+"6×13",
+"6×13",
+"6×14",
+"6×14",
+"6×15",
+"7×12",
+"5×12"
+],
+"x": [
+"Latérales poulie ou machine"
+],
+"cue": "Monte jusqu'à hauteur d'épaule, coudes un peu pliés."
+},
+{
+"n": "Oiseau banc incliné",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Épaules",
+"wk": [
+"5×12",
+"5×13",
+"5×13",
+"5×14",
+"5×14",
+"5×15",
+"6×12",
+"4×12"
+],
+"x": [
+"Oiseau machine"
+],
+"cue": "Poitrine sur le banc. Écarte les bras sans hausser les épaules."
+},
+{
+"n": "Triceps poulie corde",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Triceps",
+"wk": [
+"20×11",
+"20×12",
+"20×12",
+"20×13",
+"20×14",
+"20×15",
+"22,5×11",
+"15×12"
+],
+"x": [
+"Extension haltère au-dessus de la tête"
+],
+"cue": "Écarte la corde en bas et marque la pause."
+},
+{
+"n": "Barre EZ au front, banc incliné",
+"s": 2,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Triceps",
+"wk": [
+"20×8",
+"20×9",
+"20×9",
+"20×10",
+"20×11",
+"20×12",
+"22,5×8",
+"15×9"
+],
+"x": [
+"Extension triceps poulie, barre"
+],
+"cue": "Coudes pointés vers le plafond. Descends lentement derrière le front."
+},
+{
+"n": "Crunch banc décliné",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×11",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"5×11",
+"5×12",
+"PDC×10"
+],
+"x": [
+"Crunch au sol"
+],
+"cue": "Enroule le dos en montant. Ne tire pas sur la nuque."
+}
+]
+},
+{
+"t": "Corps entier",
+"jour": "Samedi",
+"k": "g",
+"ex": [
+{
+"n": "Presse à cuisses",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Quadriceps",
+"wk": [
+"110×10",
+"110×11",
+"110×11",
+"110×12",
+"120×9",
+"120×10",
+"120×11",
+"90×10"
+],
+"x": [
+"Squat gobelet haltère"
+],
+"cue": "Le bas du dos reste collé au dossier. Ne verrouille pas les genoux."
+},
+{
+"n": "Développé couché haltères",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Pecs",
+"wk": [
+"20×9",
+"20×10",
+"20×10",
+"20×11",
+"20×12",
+"22×9",
+"22×10",
+"18×9"
+],
+"x": [
+"Développé couché machine"
+],
+"cue": "Omoplates serrées, pieds au sol. Descends jusqu'à hauteur de poitrine."
+},
+{
+"n": "Tirage horizontal poulie",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Dos",
+"wk": [
+"45×9",
+"45×10",
+"45×10",
+"45×11",
+"45×12",
+"50×9",
+"50×10",
+"40×9"
+],
+"x": [
+"Rowing haltère un bras"
+],
+"cue": "Buste fixe. Serre les omoplates une seconde."
+},
+{
+"n": "Développé militaire Smith",
+"s": 3,
+"a": 10,
+"b": 10,
+"rest": "2 min",
+"m": "Épaules",
+"wk": [
+"32,5×10",
+"32,5×10",
+"35×10",
+"35×10",
+"35×10",
+"37,5×10",
+"37,5×10",
+"30×10"
+],
+"x": [
+"Développé épaules machine"
+],
+"cue": "Barre devant le visage. Pousse sans creuser le bas du dos."
+},
+{
+"n": "Crunch banc décliné",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×12",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"5×12",
+"5×13",
+"PDC×12"
+],
+"x": [
+"Crunch au sol"
+],
+"cue": "Enroule le dos en montant. Ne tire pas sur la nuque."
+},
+{
+"n": "Curl marteau haltères",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Biceps",
+"wk": [
+"10×10",
+"10×11",
+"10×11",
+"10×12",
+"10×13",
+"10×14",
+"10×15",
+"8×11"
+],
+"x": [
+"Curl marteau à la corde"
+],
+"cue": "Pouces vers le haut, coudes fixes le long du corps."
+},
+{
+"n": "Triceps poulie corde",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Triceps",
+"wk": [
+"20×11",
+"20×12",
+"20×12",
+"20×13",
+"20×14",
+"20×15",
+"22,5×11",
+"15×12"
+],
+"x": [
+"Extension haltère au-dessus de la tête"
+],
+"cue": "Écarte la corde en bas et marque la pause."
+}
+]
+}
+]
+},
+{
+"id": "t",
+"nom": "100 % street",
+"k": "s",
+"S": [
+{
+"t": "Corps entier 1",
+"jour": "Lundi",
+"k": "s",
+"ex": [
+{
+"n": "Tractions pronation",
+"s": 4,
+"a": 4,
+"b": 8,
+"rest": "2 min 30",
+"m": "Dos",
+"wk": [
+"PDC×4",
+"PDC×4",
+"PDC×4",
+"PDC×5",
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×4"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."
+},
+{
+"n": "Dips",
+"s": 4,
+"a": 5,
+"b": 10,
+"rest": "2 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×7",
+"PDC×7",
+"PDC×8",
+"PDC×8",
+"PDC×5"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."
+},
+{
+"n": "Squat bulgare (par jambe)",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Quadriceps",
+"wk": [
+"PDC×10",
+"PDC×11",
+"PDC×11",
+"PDC×12",
+"lent×8",
+"lent×9",
+"lent×10",
+"PDC×8"
+],
+"x": [
+"Fentes sur place",
+"Descente 3 s"
+],
+"cue": "Pied arrière sur le banc. Descends droit, le talon avant reste au sol."
+},
+{
+"n": "Rowing australien",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"PDC×9",
+"PDC×10",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"surélevé×8",
+"surélevé×9",
+"PDC×8"
+],
+"x": [
+"Barre plus haute",
+"Pieds surélevés"
+],
+"cue": "Corps droit comme une planche. Amène la poitrine à la barre."
+},
+{
+"n": "Pompes classiques",
+"s": 3,
+"a": 10,
+"b": 20,
+"rest": "1 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×11",
+"PDC×12",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×10"
+],
+"x": [
+"Mains surélevées",
+"Pieds surélevés"
+],
+"cue": "Fesses serrées, coudes à 45 degrés du corps. La poitrine frôle le sol."
+},
+{
+"n": "Relevés de genoux suspendu",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×8",
+"PDC×9",
+"PDC×9",
+"PDC×10",
+"PDC×11",
+"PDC×11",
+"PDC×12",
+"PDC×8"
+],
+"x": [
+"Allongé au sol",
+"Jambes tendues"
+],
+"cue": "Monte sans élan. Enroule le bassin en haut."
+}
+]
+},
+{
+"t": "Corps entier 2",
+"jour": "Mercredi",
+"k": "s",
+"ex": [
+{
+"n": "Pompes piquées",
+"s": 3,
+"a": 6,
+"b": 10,
+"rest": "2 min",
+"m": "Épaules",
+"wk": [
+"PDC×6",
+"PDC×7",
+"PDC×7",
+"PDC×8",
+"PDC×8",
+"PDC×9",
+"PDC×10",
+"PDC×6"
+],
+"x": [
+"Mains sur un banc",
+"Pieds surélevés"
+],
+"cue": "Fesses hautes, corps en V à l'envers. Descends la tête un peu devant les mains."
+},
+{
+"n": "Tractions supination",
+"s": 3,
+"a": 4,
+"b": 8,
+"rest": "2 min 30",
+"m": "Dos",
+"wk": [
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×7",
+"PDC×8",
+"PDC×4"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Paumes vers toi, mains à largeur d'épaules. Descends bras presque tendus."
+},
+{
+"n": "Fentes marchées (par jambe)",
+"s": 4,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"PDC×11",
+"PDC×12",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"lent×10",
+"PDC×10"
+],
+"x": [
+"Fentes arrière",
+"Descente 3 s"
+],
+"cue": "Avance d'un grand pas. Le genou arrière frôle le sol, buste droit."
+},
+{
+"n": "Pompes larges",
+"s": 3,
+"a": 8,
+"b": 15,
+"rest": "1 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×10",
+"PDC×11",
+"PDC×11",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×8"
+],
+"x": [
+"Mains surélevées",
+"Descente 3 s"
+],
+"cue": "Mains plus larges que les épaules. Descends lentement, corps gainé."
+},
+{
+"n": "Mollets une jambe, sur marche",
+"s": 3,
+"a": 12,
+"b": 20,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×17",
+"PDC×18",
+"PDC×19",
+"PDC×12"
+],
+"x": [
+"Deux jambes",
+"Plus de reps"
+],
+"cue": "Descends le talon sous la marche, puis monte le plus haut possible."
+},
+{
+"n": "Gainage",
+"s": 3,
+"a": 20,
+"b": 45,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"35 s",
+"35 s",
+"40 s",
+"40 s",
+"45 s",
+"45 s",
+"45 s",
+"30 s"
+],
+"x": [
+"Sur les genoux",
+"Bras plus avancés"
+],
+"cue": "Coudes sous les épaules, fesses serrées. Arrête dès que le dos se creuse."
+}
+]
+},
+{
+"t": "Corps entier 3",
+"jour": "Vendredi",
+"k": "s",
+"ex": [
+{
+"n": "Dips",
+"s": 3,
+"a": 5,
+"b": 10,
+"rest": "2 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×7",
+"PDC×7",
+"PDC×8",
+"PDC×8",
+"PDC×5"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."
+},
+{
+"n": "Tractions pronation",
+"s": 3,
+"a": 4,
+"b": 8,
+"rest": "2 min 30",
+"m": "Dos",
+"wk": [
+"PDC×4",
+"PDC×4",
+"PDC×4",
+"PDC×5",
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×4"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."
+},
+{
+"n": "Montées sur banc (par jambe)",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"PDC×9",
+"PDC×10",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"lent×8",
+"lent×9",
+"PDC×8"
+],
+"x": [
+"Banc plus bas",
+"Descente 3 s"
+],
+"cue": "Pousse dans la jambe du haut. Ne rebondis pas avec celle du bas."
+},
+{
+"n": "Squat",
+"s": 3,
+"a": 15,
+"b": 25,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"lent×15",
+"lent×16",
+"lent×17",
+"lent×18",
+"lent×19",
+"lent×20",
+"lent×21",
+"lent×15"
+],
+"x": [
+"S'asseoir sur un banc",
+"Descente 3 s, puis pause en bas"
+],
+"cue": "Pieds à plat, genoux dans l'axe des pieds. Dos long du début à la fin."
+},
+{
+"n": "Crunch au sol",
+"s": 3,
+"a": 12,
+"b": 20,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×17",
+"PDC×18",
+"PDC×19",
+"PDC×12"
+],
+"x": [
+"Amplitude réduite",
+"Plus de reps"
+],
+"cue": "Décolle seulement les épaules. Souffle en montant."
+}
+]
+},
+{
+"t": "Corps entier léger",
+"jour": "Dimanche",
+"k": "s",
+"ex": [
+{
+"n": "Rowing australien",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"PDC×9",
+"PDC×10",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"surélevé×8",
+"surélevé×9",
+"PDC×8"
+],
+"x": [
+"Barre plus haute",
+"Pieds surélevés"
+],
+"cue": "Corps droit comme une planche. Amène la poitrine à la barre."
+},
+{
+"n": "Pompes classiques",
+"s": 3,
+"a": 10,
+"b": 20,
+"rest": "1 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×11",
+"PDC×12",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×10"
+],
+"x": [
+"Mains surélevées",
+"Pieds surélevés"
+],
+"cue": "Fesses serrées, coudes à 45 degrés du corps. La poitrine frôle le sol."
+},
+{
+"n": "Pompes serrées",
+"s": 3,
+"a": 8,
+"b": 15,
+"rest": "1 min 30",
+"m": "Triceps",
+"wk": [
+"PDC×8",
+"PDC×9",
+"PDC×9",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"PDC×13",
+"PDC×8"
+],
+"x": [
+"Sur les genoux",
+"Pieds surélevés"
+],
+"cue": "Mains sous les épaules, coudes près du corps."
+},
+{
+"n": "Mollets une jambe, sur marche",
+"s": 3,
+"a": 12,
+"b": 20,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×17",
+"PDC×18",
+"PDC×19",
+"PDC×12"
+],
+"x": [
+"Deux jambes",
+"Plus de reps"
+],
+"cue": "Descends le talon sous la marche, puis monte le plus haut possible."
+},
+{
+"n": "Gainage",
+"s": 2,
+"a": 20,
+"b": 45,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"35 s",
+"35 s",
+"40 s",
+"40 s",
+"45 s",
+"45 s",
+"45 s",
+"30 s"
+],
+"x": [
+"Sur les genoux",
+"Bras plus avancés"
+],
+"cue": "Coudes sous les épaules, fesses serrées. Arrête dès que le dos se creuse."
+},
+{
+"n": "Gainage latéral (par côté)",
+"s": 2,
+"a": 20,
+"b": 40,
+"rest": "45 s",
+"m": "Abdos",
+"wk": [
+"25 s",
+"30 s",
+"30 s",
+"35 s",
+"35 s",
+"40 s",
+"40 s",
+"20 s"
+],
+"x": [
+"Genoux pliés",
+"Jambe levée"
+],
+"cue": "Coude sous l'épaule. Garde les hanches hautes."
+}
+]
+}
+]
+},
+{
+"id": "h",
+"nom": "Hybride",
+"k": "h",
+"S": [
+{
+"t": "Corps complet 1",
+"jour": "Lundi",
+"k": "s",
+"ex": [
+{
+"n": "Tractions pronation",
+"s": 4,
+"a": 4,
+"b": 8,
+"rest": "2 min 30",
+"m": "Dos",
+"wk": [
+"PDC×4",
+"PDC×4",
+"PDC×4",
+"PDC×5",
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×4"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."
+},
+{
+"n": "Dips",
+"s": 4,
+"a": 5,
+"b": 10,
+"rest": "2 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×7",
+"PDC×7",
+"PDC×8",
+"PDC×8",
+"PDC×5"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."
+},
+{
+"n": "Squat",
+"s": 3,
+"a": 15,
+"b": 25,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"lent×15",
+"lent×16",
+"lent×17",
+"lent×18",
+"lent×19",
+"lent×20",
+"lent×21",
+"lent×15"
+],
+"x": [
+"S'asseoir sur un banc",
+"Descente 3 s, puis pause en bas"
+],
+"cue": "Pieds à plat, genoux dans l'axe des pieds. Dos long du début à la fin."
+},
+{
+"n": "Rowing australien",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"PDC×9",
+"PDC×10",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"surélevé×8",
+"surélevé×9",
+"PDC×8"
+],
+"x": [
+"Barre plus haute",
+"Pieds surélevés"
+],
+"cue": "Corps droit comme une planche. Amène la poitrine à la barre."
+},
+{
+"n": "Pompes classiques",
+"s": 2,
+"a": 10,
+"b": 20,
+"rest": "1 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×11",
+"PDC×12",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×10"
+],
+"x": [
+"Mains surélevées",
+"Pieds surélevés"
+],
+"cue": "Fesses serrées, coudes à 45 degrés du corps. La poitrine frôle le sol."
+},
+{
+"n": "Mollets une jambe, sur marche",
+"s": 2,
+"a": 12,
+"b": 20,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×17",
+"PDC×18",
+"PDC×19",
+"PDC×12"
+],
+"x": [
+"Deux jambes",
+"Plus de reps"
+],
+"cue": "Descends le talon sous la marche, puis monte le plus haut possible."
+},
+{
+"n": "Relevés de genoux suspendu",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×8",
+"PDC×9",
+"PDC×9",
+"PDC×10",
+"PDC×11",
+"PDC×11",
+"PDC×12",
+"PDC×8"
+],
+"x": [
+"Allongé au sol",
+"Jambes tendues"
+],
+"cue": "Monte sans élan. Enroule le bassin en haut."
+}
+]
+},
+{
+"t": "Jambes et bras",
+"jour": "Mardi",
+"k": "g",
+"ex": [
+{
+"n": "Presse à cuisses",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "2 min",
+"m": "Quadriceps",
+"wk": [
+"100×10",
+"100×11",
+"100×12",
+"100×12",
+"100×13",
+"100×14",
+"100×15",
+"80×10"
+],
+"x": [
+"Hack squat"
+],
+"cue": "Le bas du dos reste collé au dossier. Ne verrouille pas les genoux."
+},
+{
+"n": "Leg curl",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Ischios",
+"wk": [
+"30×11",
+"30×12",
+"30×12",
+"30×13",
+"30×14",
+"30×15",
+"35×10",
+"25×11"
+],
+"x": [
+"Soulevé roumain haltères"
+],
+"cue": "Les hanches ne bougent pas. Freine le retour."
+},
+{
+"n": "Leg extension",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"35×11",
+"35×12",
+"35×12",
+"35×13",
+"35×14",
+"35×15",
+"40×10",
+"30×11"
+],
+"x": [
+"Fentes haltères"
+],
+"cue": "Marque une seconde de pause jambes tendues."
+},
+{
+"n": "Mollets assis machine",
+"s": 2,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"30×12",
+"30×13",
+"30×13",
+"30×14",
+"30×14",
+"30×15",
+"32,5×12",
+"25×12"
+],
+"x": [
+"Mollets à la presse"
+],
+"cue": "Grande amplitude, sans rebond en bas."
+},
+{
+"n": "Curl pupitre EZ",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Biceps",
+"wk": [
+"17,5×10",
+"17,5×11",
+"17,5×11",
+"17,5×12",
+"17,5×13",
+"17,5×14",
+"17,5×15",
+"12,5×10"
+],
+"x": [
+"Curl barre EZ debout"
+],
+"cue": "Les bras restent posés. Ne tends pas les coudes brusquement en bas."
+},
+{
+"n": "Curl marteau haltères",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Biceps",
+"wk": [
+"8×11",
+"8×12",
+"8×12",
+"8×13",
+"8×14",
+"8×15",
+"10×10",
+"6×11"
+],
+"x": [
+"Curl marteau à la corde"
+],
+"cue": "Pouces vers le haut, coudes fixes le long du corps."
+},
+{
+"n": "Extension triceps poulie, barre",
+"s": 2,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Triceps",
+"wk": [
+"20×11",
+"20×12",
+"20×12",
+"20×13",
+"20×14",
+"20×15",
+"22,5×11",
+"15×11"
+],
+"x": [
+"Barre EZ au front"
+],
+"cue": "Coudes collés au corps. Seuls les avant-bras bougent."
+},
+{
+"n": "Triceps poulie corde",
+"s": 2,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Triceps",
+"wk": [
+"15×12",
+"15×13",
+"15×13",
+"15×14",
+"15×14",
+"15×15",
+"17,5×12",
+"12,5×12"
+],
+"x": [
+"Extension haltère au-dessus de la tête"
+],
+"cue": "Écarte la corde en bas et marque la pause."
+}
+]
+},
+{
+"t": "Corps complet 2",
+"jour": "Jeudi",
+"k": "s",
+"ex": [
+{
+"n": "Dips",
+"s": 3,
+"a": 5,
+"b": 10,
+"rest": "2 min 30",
+"m": "Pecs",
+"wk": [
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×7",
+"PDC×7",
+"PDC×8",
+"PDC×8",
+"PDC×5"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Descends jusqu'à avoir le bras parallèle au sol, pas plus bas. Épaules loin des oreilles."
+},
+{
+"n": "Tractions pronation",
+"s": 3,
+"a": 4,
+"b": 8,
+"rest": "2 min 30",
+"m": "Dos",
+"wk": [
+"PDC×4",
+"PDC×4",
+"PDC×4",
+"PDC×5",
+"PDC×5",
+"PDC×6",
+"PDC×6",
+"PDC×4"
+],
+"x": [
+"Descentes lentes seules",
+"Descente 3 s"
+],
+"cue": "Mains un peu plus larges que les épaules. Tire les coudes vers les poches."
+},
+{
+"n": "Montées sur banc (par jambe)",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"PDC×9",
+"PDC×10",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"lent×8",
+"lent×9",
+"PDC×8"
+],
+"x": [
+"Banc plus bas",
+"Descente 3 s"
+],
+"cue": "Pousse dans la jambe du haut. Ne rebondis pas avec celle du bas."
+},
+{
+"n": "Squat bulgare (par jambe)",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Quadriceps",
+"wk": [
+"PDC×10",
+"PDC×11",
+"PDC×11",
+"PDC×12",
+"lent×8",
+"lent×9",
+"lent×10",
+"PDC×8"
+],
+"x": [
+"Fentes sur place",
+"Descente 3 s"
+],
+"cue": "Pied arrière sur le banc. Descends droit, le talon avant reste au sol."
+},
+{
+"n": "Crunch au sol",
+"s": 3,
+"a": 12,
+"b": 20,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×16",
+"PDC×17",
+"PDC×18",
+"PDC×19",
+"PDC×12"
+],
+"x": [
+"Amplitude réduite",
+"Plus de reps"
+],
+"cue": "Décolle seulement les épaules. Souffle en montant."
+}
+]
+},
+{
+"t": "Pecs, épaules, dos",
+"jour": "Samedi",
+"k": "g",
+"ex": [
+{
+"n": "Développé incliné, Smith ou haltères",
+"s": 4,
+"a": 10,
+"b": 15,
+"rest": "2 min",
+"m": "Pecs",
+"wk": [
+"16×10",
+"16×11",
+"16×11",
+"16×12",
+"16×13",
+"16×14",
+"16×15",
+"12×10"
+],
+"x": [
+"Développé incliné machine"
+],
+"cue": "Même inclinaison. Omoplates serrées, descends lentement."
+},
+{
+"n": "Tirage vertical un bras (par bras)",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"20×10",
+"20×11",
+"20×11",
+"20×12",
+"20×13",
+"20×14",
+"20×15",
+"15×10"
+],
+"x": [
+"Rowing haltère un bras"
+],
+"cue": "Laisse l'épaule monter, puis tire le coude vers la hanche."
+},
+{
+"n": "Tirage horizontal poulie",
+"s": 3,
+"a": 10,
+"b": 15,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"40×10",
+"40×11",
+"40×11",
+"40×12",
+"40×13",
+"40×14",
+"40×15",
+"30×10"
+],
+"x": [
+"Rowing machine"
+],
+"cue": "Buste fixe. Serre les omoplates une seconde."
+},
+{
+"n": "Élévation latérale haltères",
+"s": 4,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Épaules",
+"wk": [
+"5×12",
+"5×13",
+"5×13",
+"5×14",
+"5×14",
+"5×15",
+"6×12",
+"4×12"
+],
+"x": [
+"Latérales poulie ou machine"
+],
+"cue": "Monte jusqu'à hauteur d'épaule, coudes un peu pliés."
+},
+{
+"n": "Oiseau machine",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Épaules",
+"wk": [
+"20×12",
+"20×13",
+"20×13",
+"20×14",
+"20×14",
+"20×15",
+"22,5×12",
+"15×12"
+],
+"x": [
+"Oiseau haltères, banc incliné"
+],
+"cue": "Pousse vers l'extérieur avec les coudes, sans hausser les épaules."
+}
+]
+}
+]
+},
+{
+"id": "g",
+"nom": "100 % girl",
+"k": "g",
+"S": [
+{
+"t": "Jambes + dos",
+"jour": "Lundi",
+"k": "g",
+"ex": [
+{
+"n": "Hip thrust (barre ou machine)",
+"s": 4,
+"a": 8,
+"b": 12,
+"rest": "2 min",
+"m": "Fessiers",
+"wk": [
+"40×9",
+"40×10",
+"40×10",
+"40×11",
+"40×12",
+"42,5×9",
+"42,5×10",
+"35×9"
+],
+"x": [
+"Pont fessier au sol, une barre sur les hanches"
+],
+"cue": "Haut du dos sur le banc, pieds à plat. Pousse avec les talons, serre les fessiers 1 seconde en haut, menton rentré."
+},
+{
+"n": "Presse à cuisses, pieds hauts",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "2 min",
+"m": "Fessiers",
+"wk": [
+"80×11",
+"80×11",
+"80×12",
+"80×12",
+"80×12",
+"82,5×11",
+"82,5×12",
+"67,5×11"
+],
+"x": [
+"Squat gobelet haltère"
+],
+"cue": "Pieds hauts et écartés sur la plateforme pour travailler les fessiers. Descends jusqu'à ce que le bas du dos reste collé au dossier."
+},
+{
+"n": "Squat gobelet",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"12×11",
+"12×11",
+"12×12",
+"12×12",
+"12×12",
+"14×11",
+"14×12",
+"10×11"
+],
+"x": [],
+"cue": "Haltère contre la poitrine. Descends en gardant le buste droit, genoux dans l'axe des pieds.",
+"dn": 1
+},
+{
+"n": "Leg extension",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min 30",
+"m": "Quadriceps",
+"wk": [
+"25×13",
+"25×14",
+"25×14",
+"25×14",
+"25×15",
+"27,5×13",
+"27,5×14",
+"21×13"
+],
+"x": [
+"Squat gobelet haltère"
+],
+"cue": "Dos calé, monte jusqu'à tendre la jambe sans claquer, redescends en 3 secondes."
+},
+{
+"n": "Mollets debout machine",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"30×13",
+"30×14",
+"30×14",
+"30×14",
+"30×15",
+"32,5×13",
+"32,5×14",
+"25×13"
+],
+"x": [
+"Mollets debout, haltères, sur une marche"
+],
+"cue": "Monte sur la pointe des pieds, marque 1 seconde en haut, descends complètement."
+},
+{
+"n": "Tirage vertical",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"30×11",
+"30×11",
+"30×12",
+"30×12",
+"30×12",
+"32,5×11",
+"32,5×12",
+"25×11"
+],
+"x": [
+"Tirage à la poulie haute, prise neutre"
+],
+"cue": "Poitrine sortie, tire la barre vers le haut de la poitrine en menant avec les coudes."
+},
+{
+"n": "Rowing inversé (barre basse)",
+"s": 3,
+"a": 8,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"PDC×9",
+"PDC×10",
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"PDC×12",
+"PDC×12",
+"PDC×9"
+],
+"x": [
+"Rowing à la poulie, prise neutre"
+],
+"cue": "Allongée sous la barre, corps gainé. Tire la poitrine vers la barre. Plie les genoux pour faciliter.",
+"nm": 1
+}
+]
+},
+{
+"t": "Épaules, biceps, triceps",
+"jour": "Mercredi",
+"k": "g",
+"ex": [
+{
+"n": "Développé épaules haltères",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Épaules",
+"wk": [
+"8×11",
+"8×11",
+"8×12",
+"8×12",
+"8×12",
+"9×11",
+"9×12",
+"7×11"
+],
+"x": [
+"Développé épaules à la machine"
+],
+"cue": "Assise, dos contre le dossier. Pousse sans cambrer, coudes légèrement devant."
+},
+{
+"n": "Élévation latérale haltères",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Épaules",
+"wk": [
+"4×13",
+"4×14",
+"4×14",
+"4×14",
+"4×15",
+"5×13",
+"5×14",
+"3,5×13"
+],
+"x": [],
+"cue": "Monte les bras sur les côtés jusqu'à l'horizontale, sans balancer le buste."
+},
+{
+"n": "Curl marteau haltères",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min",
+"m": "Biceps",
+"wk": [
+"8×11",
+"8×11",
+"8×12",
+"8×12",
+"8×12",
+"9×11",
+"9×12",
+"7×11"
+],
+"x": [],
+"cue": "Coudes collés au corps, poignets neutres."
+},
+{
+"n": "Triceps poulie corde",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min",
+"m": "Triceps",
+"wk": [
+"15×11",
+"15×11",
+"15×12",
+"15×12",
+"15×12",
+"17×11",
+"17×12",
+"13×11"
+],
+"x": [],
+"cue": "Coudes fixes le long du corps, écarte la corde en bas."
+},
+{
+"n": "Extension triceps au-dessus de la tête",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min",
+"m": "Triceps",
+"wk": [
+"6×11",
+"6×11",
+"6×12",
+"6×12",
+"6×12",
+"7×11",
+"7×12",
+"5×11"
+],
+"x": [
+"Triceps poulie corde, une série en plus"
+],
+"cue": "Un haltère tenu à deux mains derrière la tête, coudes serrés."
+}
+]
+},
+{
+"t": "Jambes + cardio",
+"jour": "Jeudi",
+"k": "g",
+"ex": [
+{
+"n": "Soulevé de terre roumain",
+"s": 3,
+"a": 8,
+"b": 10,
+"rest": "2 min",
+"m": "Ischios",
+"wk": [
+"30×9",
+"30×9",
+"30×10",
+"30×10",
+"30×10",
+"32,5×9",
+"32,5×10",
+"25×9"
+],
+"x": [
+"Soulevé de terre haltères"
+],
+"cue": "Genoux à peine fléchis, pousse les fesses vers l'arrière, barre contre les jambes. Dos plat."
+},
+{
+"n": "Presse inclinée, pieds bas",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "2 min",
+"m": "Quadriceps",
+"wk": [
+"70×11",
+"70×11",
+"70×12",
+"70×12",
+"70×12",
+"72,5×11",
+"72,5×12",
+"60×11"
+],
+"x": [
+"Squat gobelet haltère"
+],
+"cue": "Pieds bas et serrés sur la plateforme : ça cible plus les cuisses. Descends profond, sans décoller le bas du dos.",
+"dn": 1
+},
+{
+"n": "Fentes marchées (par jambe)",
+"s": 3,
+"a": 10,
+"b": 10,
+"rest": "1 min 30",
+"m": "Fessiers",
+"wk": [
+"8×10",
+"8×10",
+"8×10",
+"8×10",
+"8×10",
+"9×11",
+"9×12",
+"7×11"
+],
+"x": [
+"Fentes sur place"
+],
+"cue": "Grand pas, buste légèrement penché pour cibler les fessiers. Pousse dans le talon avant."
+},
+{
+"n": "Leg curl",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Ischios",
+"wk": [
+"25×11",
+"25×11",
+"25×12",
+"25×12",
+"25×12",
+"27,5×11",
+"27,5×12",
+"21×11"
+],
+"x": [],
+"cue": "Hanches collées au banc, descends lentement en 3 secondes."
+},
+{
+"n": "Crunch au sol",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Abdos",
+"wk": [
+"PDC×13",
+"PDC×14",
+"PDC×14",
+"PDC×14",
+"PDC×15",
+"PDC×15",
+"PDC×15",
+"PDC×13"
+],
+"x": [
+"Crunch, jambes sur un banc"
+],
+"cue": "Dos au sol, genoux fléchis. Enroule le haut du corps en soufflant, sans tirer sur la nuque, redescends lentement.",
+"nm": 1
+},
+{
+"n": "Mollets assis machine",
+"s": 3,
+"a": 15,
+"b": 15,
+"rest": "1 min",
+"m": "Mollets",
+"wk": [
+"20×15",
+"20×15",
+"20×15",
+"20×15",
+"20×15",
+"22×16",
+"22×17",
+"17×16"
+],
+"x": [],
+"cue": "Pointe des pieds, amplitude complète, pause en haut."
+},
+{
+"n": "Cardio : tapis incliné ou rameur",
+"s": 1,
+"a": 10,
+"b": 15,
+"rest": "0 s",
+"m": "Cardio",
+"wk": [
+"PDC×10",
+"PDC×11",
+"PDC×12",
+"PDC×12",
+"PDC×13",
+"PDC×14",
+"PDC×15",
+"PDC×10"
+],
+"x": [
+"Rameur, 10 minutes à allure régulière"
+],
+"cue": "Après la musculation, allure modérée : tu peux encore parler. Tapis : marche inclinée, pente 8 à 10 %, 5 à 6 km/h. Rameur : 10 minutes, allure régulière. La durée est en minutes.",
+"cardio": 1
+}
+]
+},
+{
+"t": "Dos, biceps, épaules",
+"jour": "Samedi",
+"k": "g",
+"ex": [
+{
+"n": "Tractions assistées",
+"s": 3,
+"a": 6,
+"b": 10,
+"rest": "2 min",
+"m": "Dos",
+"wk": [
+"aide 30×7",
+"aide 30×8",
+"aide 30×8",
+"aide 30×9",
+"aide 30×10",
+"aide 25×7",
+"aide 25×8",
+"aide 35×7"
+],
+"x": [
+"Tirage vertical prise serrée"
+],
+"cue": "Genou sur le coussin, tire la poitrine vers la barre. Réduis l'aide quand tu fais 10 reps propres."
+},
+{
+"n": "Rowing buste penché haltères",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min 30",
+"m": "Dos",
+"wk": [
+"10×11",
+"10×11",
+"10×12",
+"10×12",
+"10×12",
+"12×11",
+"12×12",
+"8,5×11"
+],
+"x": [],
+"cue": "Dos plat, tire les haltères vers les hanches.",
+"dn": 1
+},
+{
+"n": "Oiseau buste penché",
+"s": 3,
+"a": 12,
+"b": 15,
+"rest": "1 min",
+"m": "Arrière d'épaule",
+"wk": [
+"4×13",
+"4×14",
+"4×14",
+"4×14",
+"4×15",
+"5×13",
+"5×14",
+"3,5×13"
+],
+"x": [],
+"cue": "Buste penché, ouvre les bras sans monter les épaules."
+},
+{
+"n": "Curl pupitre haltère",
+"s": 3,
+"a": 10,
+"b": 12,
+"rest": "1 min",
+"m": "Biceps",
+"wk": [
+"10×11",
+"10×11",
+"10×12",
+"10×12",
+"10×12",
+"12×11",
+"12×12",
+"8,5×11"
+],
+"x": [],
+"cue": "Bras posés sur le pupitre, descends lentement."
+},
+{
+"n": "Élévations latérales légères",
+"s": 2,
+"a": 15,
+"b": 15,
+"rest": "1 min",
+"m": "Épaules",
+"wk": [
+"4×15",
+"4×15",
+"4×15",
+"4×15",
+"4×15",
+"5×16",
+"5×17",
+"3,5×16"
+],
+"x": [],
+"cue": "Légères, contrôlées, sans élan."
+}
+]
+}
+]
+}
+]

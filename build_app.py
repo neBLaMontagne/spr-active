@@ -15,15 +15,25 @@ SLUG={"Barre EZ au front, banc incliné":"skull-crusher","Crunch au sol":"crunch
 "Presse à cuisses":"leg-press","Relevés de genoux suspendu":"hanging-knee-raise","Rowing australien":"inverted-row","Rowing barre":"barbell-row","Squat":"bodyweight-squat",
 "Squat barre ou Smith":"smith-machine-squat","Squat bulgare (par jambe)":"bulgarian-split-squat","Tirage horizontal poulie":"seated-row","Tirage vertical large":"wide-grip-lat-pulldown",
 "Tirage vertical un bras (par bras)":"lat-pulldown","Tractions":"assisted-pull-up","Tractions pronation":"pull-up","Tractions supination":"chin-up","Triceps poulie corde":"rope-tricep-pushdown",
-"Élévation latérale":"lateral-raise","Élévation latérale haltères":"lateral-raise"}
+"Élévation latérale":"lateral-raise","Élévation latérale haltères":"lateral-raise",
+"Hip thrust (barre ou machine)":"none","Presse à cuisses, pieds hauts":"leg-press","Squat gobelet":"bodyweight-squat","Mollets debout machine":"standing-calf-raise",
+"Tirage vertical":"lat-pulldown","Rowing inversé (barre basse)":"inverted-row","Développé épaules haltères":"seated-dumbbell-press","Extension triceps au-dessus de la tête":"none",
+"Soulevé de terre roumain":"none","Presse inclinée, pieds bas":"leg-press","Abduction de hanche à la machine":"none","Cardio : tapis incliné ou rameur":"cardio",
+"Tractions assistées":"assisted-pull-up","Rowing buste penché haltères":"barbell-row","Oiseau buste penché":"bent-over-rear-delt-raise","Curl pupitre haltère":"preacher-curl",
+"Élévations latérales légères":"lateral-raise"}
 used={e["n"] for p in DATA for s in p["S"] for e in s["ex"]}
 assert used<=set(SLUG),used-set(SLUG)
 for p in DATA:
     for s in p["S"]:
         for e in s["ex"]: e["d"]=SLUG[e["n"]]; e["xd"]=[SLUG.get(x) for x in e["x"]]
-slugs=sorted({SLUG[n] for n in used}); assert set(slugs)<=set(FR),set(slugs)-set(FR)
+slugs=sorted({SLUG[n] for n in used}-{"none","cardio"}); assert set(slugs)<=set(FR),set(slugs)-set(FR)
 rnd=lambda d:re.sub(r'(\d+\.\d)\d+',r'\1',d)
 sprite="".join(f'<symbol id="f-{s}-{i+1}" viewBox="0 0 512 512"><path d="{rnd(FR[s][i])}" fill-rule="evenodd"/></symbol>' for s in slugs for i in range(3))
+# jump-lunge : compose a partir de forward-lunge (fente, saut, fente miroir = jambe opposee)
+_p=lambda i:rnd(FR["forward-lunge"][i])
+sprite+=(f'<symbol id="f-jump-lunge-1" viewBox="0 0 512 512"><path d="{_p(0)}" fill-rule="evenodd"/></symbol>'
+ f'<symbol id="f-jump-lunge-2" viewBox="0 0 512 512"><path transform="translate(0 -28)" d="{_p(2)}" fill-rule="evenodd"/></symbol>'
+ f'<symbol id="f-jump-lunge-3" viewBox="0 0 512 512"><path transform="translate(512 0) scale(-1 1)" d="{_p(0)}" fill-rule="evenodd"/></symbol>')
 # logo (version fond sombre)
 def sym(id):
     o=""
