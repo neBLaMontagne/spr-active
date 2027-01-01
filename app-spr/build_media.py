@@ -19,7 +19,7 @@ for f in sorted(os.listdir(SRC)):
     bx=int(min(max(cx-side/2,0),W-side)); by=int(min(max(cy-side/2,0),H-side)); s=int(side)
     crop=lambda im:im[by:by+s,bx:bx+s]
     a=crop(fr[0]).astype(np.float32); d=[np.abs(crop(x).astype(np.float32)-a).mean() for x in fr]; ib=int(np.argmax(d))
-    for tag,i in(("a",0),("b",ib)):
+    for tag,i in(("a",0),):
         im=Image.fromarray(cv2.cvtColor(crop(fr[i]),cv2.COLOR_BGR2RGB)).resize((SZ,SZ),Image.LANCZOS)
         im.save(f"{OUT}/{n}_{tag}.webp",quality=82,method=6)
     shutil.copyfile(f"{SRC}/{f}",f"{OUT}/{f}"); res[n]=dict(box=[bx,by,s],b=ib,n=len(fr))

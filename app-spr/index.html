@@ -71,7 +71,7 @@ input,select{font:inherit;color:#fff}
 .fw.d3{aspect-ratio:10/11}.fw .v3{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;opacity:0}
 .fw.ok3 .v3{opacity:1}.fw.ok3 svg.fig{visibility:hidden}
 .fw .two{position:absolute;inset:0;display:block}.fw .two img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.fw .two .p2{opacity:0;animation:p2 var(--dur,2.4s) step-end infinite}@keyframes p2{0%{opacity:0}50%{opacity:1}}
-.fw img.st1,.th4 img.st1{width:100%;height:100%;object-fit:cover;display:block}.th4 img.st1{position:absolute;inset:0}.fig.st use{animation:none}.fig.st .a1{opacity:1}
+.fw img.st1,.th4 img.st1{width:100%;height:100%;object-fit:cover;display:block}.th4 img.st1{position:absolute;inset:0}.fig.st use{animation:none}.fig.st .a2{opacity:1}
 .fw .v3.vm{opacity:1;object-fit:contain;object-position:50% 50%}#md .fw.d3{aspect-ratio:auto;height:58vh}#md .fw.d3 .v3{object-position:50% 50%}
 @media(prefers-reduced-motion:reduce){.fw .two .p2{animation:none}}
 .fig use{fill:#fff;opacity:0;animation-duration:var(--dur,2.4s);animation-iteration-count:infinite;animation-timing-function:step-end}
@@ -354,9 +354,9 @@ const ICON={none:'<g fill="none" stroke="#EAD8DA" stroke-width="10" stroke-linec
 const fig=(d,cls='')=>ICON[d]?`<svg class="fig ${cls}" viewBox="0 0 512 512" aria-hidden="true">${ICON[d]}</svg>`:`<svg class="fig ${cls}" viewBox="0 0 512 512" aria-hidden="true"><use class="a1" href="#f-${d}-1"/><use class="a2" href="#f-${d}-2"/><use class="a3" href="#f-${d}-3"/></svg>`;
 // ---------- animations 3D (dossier anim/, une repetition par fichier, lue en boucle)
 const A3D={'barbell-row':'rowing_barre','bent-over-rear-delt-raise':'oiseau_banc_incline','bodyweight-squat':'squat','bulgarian-split-squat':'squat_bulgare','chest-dip':'dips_buste_avant','chin-up':'tractions_supination','crunch':'crunch_sol','decline-sit-up':'crunch_banc_decline','diamond-push-up':'pompes_serrees','dip':'dips','dumbbell-bench-press':'developpe_couche_halteres','forward-lunge':'fentes_halteres','hammer-curl':'curl_marteau_halteres','hanging-knee-raise':'releves_genoux_suspendu','incline-bench-press':'developpe_incline_barre','incline-dumbbell-press':'developpe_incline_halteres','inverted-row':'rowing_australien','lateral-raise':'elevation_laterale','leg-extension':'leg_extension','leg-press':'presse_cuisses','lying-leg-curl':'leg_curl','overhead-press':'developpe_militaire_smith','pike-push-up':'pompes_piquees','plank':'gainage','preacher-curl':'curl_pupitre_ez','pull-up':'tractions_pronation','push-up':'pompes_classiques','reverse-pec-deck':'oiseau_machine','rope-tricep-pushdown':'triceps_poulie_corde','seated-calf-raise':'mollets_assis_machine','seated-dumbbell-press':'developpe_halteres_assis','seated-row':'tirage_horizontal_poulie','side-plank':'gainage_lateral','single-leg-calf-raise':'mollets_une_jambe','skull-crusher':'barre_front_incline','smith-machine-squat':'squat_barre','spider-curl':'curl_spider_ez','standing-calf-raise':'mollets_debout_machine','step-up':'montees_banc','tricep-pushdown':'extension_triceps_barre','walking-lunge':'fentes_marchees','wide-grip-lat-pulldown':'tirage_vertical_large','wide-push-up':'pompes_larges'};
-// image fixe (vignette), deux poses du mouvement (carte), vidéo 3D (bouton Démo). Sans vidéo 3D : le dessin d'avant.
-const stat=d=>A3D[d]?`<img class="st1" src="anim/${A3D[d]}_a.webp" alt="" draggable="false">`:fig(d,'st');
-const card3=d=>A3D[d]?`<span class="two"><img class="p1" src="anim/${A3D[d]}_a.webp" alt="" draggable="false"><img class="p2" src="anim/${A3D[d]}_b.webp" alt="" draggable="false"></span>`:fig(d);
+// illustration fixe (vignette), illustration animée (carte), vidéo 3D seulement dans la fenêtre Démo.
+const stat=d=>fig(d,'st');
+const card3=d=>fig(d);
 const fig3=d=>A3D[d]?`<video class="v3 vm" data-v="${A3D[d]}" poster="anim/${A3D[d]}_a.webp" muted loop playsinline preload="none" aria-hidden="true"></video>`:fig(d);
 const vUrl={},vGet=n=>vUrl[n]??=fetch('anim/'+n+'.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(b)).catch(()=>{delete vUrl[n];return'anim/'+n+'.mp4'});
 const vPlay=async x=>{if(!x.src){const u=await vGet(x.dataset.v);if(!x.src)x.src=u}if(x.dataset.on&&!x.dataset.stop)x.play().catch(()=>{})};
