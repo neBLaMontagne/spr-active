@@ -1951,14 +1951,14 @@
 "80×12",
 "80×12",
 "80×12",
-"82,5×11",
-"82,5×12",
-"67,5×11"
+"85×11",
+"85×12",
+"70×11"
 ],
 "x": [
-"Squat gobelet haltère"
+"Fentes haltères"
 ],
-"cue": "Pieds hauts et écartés sur la plateforme pour travailler les fessiers. Descends jusqu'à ce que le bas du dos reste collé au dossier."
+"cue": "Pieds hauts et écartés sur la plateforme pour travailler les fessiers. Descends tant que le bas du dos reste collé au dossier."
 },
 {
 "n": "Squat à la Smith, pieds devant",
@@ -1997,10 +1997,10 @@
 "25×15",
 "27,5×13",
 "27,5×14",
-"21×13"
+"20×13"
 ],
 "x": [
-"Squat gobelet haltère"
+"Squat bulgare"
 ],
 "cue": "Dos calé, monte jusqu'à tendre la jambe sans claquer, redescends en 3 secondes."
 },
@@ -2137,9 +2137,11 @@
 "4×15",
 "5×13",
 "5×14",
-"3,5×13"
+"3×13"
 ],
-"x": [],
+"x": [
+"Latérales poulie ou machine"
+],
 "cue": "Monte les bras sur les côtés jusqu'à l'horizontale, sans balancer le buste."
 },
 {
@@ -2159,7 +2161,9 @@
 "9×12",
 "7×11"
 ],
-"x": [],
+"x": [
+"Curl marteau à la corde"
+],
 "cue": "Coudes collés au corps, poignets neutres."
 },
 {
@@ -2175,11 +2179,13 @@
 "15×12",
 "15×12",
 "15×12",
-"17×11",
-"17×12",
-"13×11"
+"17,5×11",
+"17,5×12",
+"12,5×11"
 ],
-"x": [],
+"x": [
+"Extension triceps à la machine"
+],
 "cue": "Coudes fixes le long du corps, écarte la corde en bas."
 },
 {
@@ -2251,50 +2257,10 @@
 "PDC×10",
 "PDC×10"
 ],
-"x": [],
+"x": [
+"Vélo, 10 min"
+],
 "cue": "Pour t'échauffer avant les jambes. Marche inclinée, pente 8 à 10 %, 5 à 6 km/h, sans t'appuyer sur les barres. Allure modérée : tu peux encore parler.",
-"cardio": 1
-},
-{
-"n": "Cardio : escalier",
-"s": 1,
-"a": 10,
-"b": 10,
-"rest": "0 s",
-"m": "Cardio",
-"wk": [
-"PDC×10",
-"PDC×10",
-"PDC×10",
-"PDC×10",
-"PDC×10",
-"PDC×10",
-"PDC×10",
-"PDC×10"
-],
-"x": [],
-"cue": "Allure confortable, sans t'appuyer sur les barres. Garde le dos droit et regarde devant toi.",
-"cardio": 1
-},
-{
-"n": "Cardio : rameur",
-"s": 1,
-"a": 5,
-"b": 5,
-"rest": "0 s",
-"m": "Cardio",
-"wk": [
-"PDC×5",
-"PDC×5",
-"PDC×5",
-"PDC×5",
-"PDC×5",
-"PDC×5",
-"PDC×5",
-"PDC×5"
-],
-"x": [],
-"cue": "Allure régulière. Pousse avec les jambes, puis tire avec le dos et les bras. Reste souple.",
 "cardio": 1
 },
 {
@@ -2310,12 +2276,12 @@
 "70×12",
 "70×12",
 "70×12",
-"72,5×11",
-"72,5×12",
+"75×11",
+"75×12",
 "60×11"
 ],
 "x": [
-"Squat gobelet haltère"
+"Hack squat"
 ],
 "cue": "Pieds bas et serrés sur la plateforme : ça cible plus les cuisses. Descends profond, sans décoller le bas du dos.",
 "dn": 1
@@ -2333,9 +2299,9 @@
 "10×14",
 "10×14",
 "10×15",
-"12×13",
-"12×14",
-"8,5×13"
+"12,5×13",
+"12,5×14",
+"7,5×13"
 ],
 "x": [
 "Kickback avec un élastique"
@@ -2357,9 +2323,11 @@
 "25×12",
 "27,5×11",
 "27,5×12",
-"21×11"
+"20×11"
 ],
-"x": [],
+"x": [
+"Soulevé roumain haltères"
+],
 "cue": "Hanches collées au banc, descends lentement en 3 secondes."
 },
 {
@@ -2377,10 +2345,10 @@
 "25×12",
 "27,5×11",
 "27,5×12",
-"21×11"
+"20×11"
 ],
 "x": [
-"Leg curl couché"
+"Leg curl debout à la poulie"
 ],
 "cue": "Dos calé, coussin bien réglé au-dessus des chevilles. Fléchis les jambes sans à-coup, reviens lentement."
 },
@@ -2397,11 +2365,13 @@
 "20×15",
 "20×15",
 "20×15",
-"22×15",
-"22×15",
-"17×15"
+"22,5×15",
+"22,5×15",
+"17,5×15"
 ],
-"x": [],
+"x": [
+"Mollets assis, haltère sur la cuisse"
+],
 "cue": "Pointe des pieds, amplitude complète, pause en haut."
 },
 {
@@ -2426,6 +2396,52 @@
 ],
 "cue": "Dos au sol, genoux fléchis. Enroule le haut du corps en soufflant, sans tirer sur la nuque, redescends lentement.",
 "nm": 1
+},
+{
+"n": "Cardio : escalier",
+"s": 1,
+"a": 10,
+"b": 10,
+"rest": "0 s",
+"m": "Cardio",
+"wk": [
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10",
+"PDC×10"
+],
+"x": [
+"Vélo elliptique, 10 min"
+],
+"cue": "Allure confortable, sans t'appuyer sur les barres. Garde le dos droit et regarde devant toi.",
+"cardio": 1
+},
+{
+"n": "Cardio : rameur",
+"s": 1,
+"a": 5,
+"b": 5,
+"rest": "0 s",
+"m": "Cardio",
+"wk": [
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5",
+"PDC×5"
+],
+"x": [
+"Vélo, 5 min"
+],
+"cue": "Allure régulière. Pousse avec les jambes, puis tire avec le dos et les bras. Reste souple.",
+"cardio": 1
 }
 ]
 },
@@ -2493,9 +2509,11 @@
 "10×12",
 "12×11",
 "12×12",
-"8,5×11"
+"8×11"
 ],
-"x": [],
+"x": [
+"Rowing machine"
+],
 "cue": "Dos plat, tire les haltères vers les hanches.",
 "dn": 1
 },
@@ -2514,9 +2532,11 @@
 "4×15",
 "5×13",
 "5×14",
-"3,5×13"
+"3×13"
 ],
-"x": [],
+"x": [
+"Oiseau machine"
+],
 "cue": "Buste penché, ouvre les bras sans monter les épaules."
 },
 {
@@ -2534,9 +2554,11 @@
 "10×12",
 "12×11",
 "12×12",
-"8,5×11"
+"8×11"
 ],
-"x": [],
+"x": [
+"Curl barre EZ debout"
+],
 "cue": "Bras posés sur le pupitre, descends lentement."
 },
 {
@@ -2547,16 +2569,18 @@
 "rest": "1 min",
 "m": "Épaules",
 "wk": [
+"3×15",
+"3×15",
+"3×15",
+"3×15",
+"3×15",
 "4×15",
 "4×15",
-"4×15",
-"4×15",
-"4×15",
-"5×15",
-"5×15",
-"3,5×15"
+"2×15"
 ],
-"x": [],
+"x": [
+"Latérales poulie ou machine"
+],
 "cue": "Légères, contrôlées, sans élan."
 }
 ]
