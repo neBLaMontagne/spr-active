@@ -7,15 +7,15 @@ def wk_kg(kg,a,b):
     inc=1 if kg<10 else 2 if kg<25 else 2.5
     r=[min(b,round(a+1+i*(b-a-1)/4)) for i in range(5)]
     c=[f"{fm(kg)}×{r[i]}" for i in range(5)]
-    c+= [f"{fm(rnk(kg+inc))}×{a+1}",f"{fm(rnk(kg+inc))}×{a+2}",f"{fm(rnk(kg*.85))}×{a+1}"]
+    c+= [f"{fm(rnk(kg+inc))}×{min(b,a+1)}",f"{fm(rnk(kg+inc))}×{min(b,a+2)}",f"{fm(rnk(kg*.85))}×{min(b,a+1)}"]
     return c
 def wk_pdc(a,b):
     r=[min(b,round(a+1+i*(b-a-1)/4)) for i in range(5)]
-    return [f"PDC×{x}" for x in r]+[f"PDC×{b}",f"PDC×{b}",f"PDC×{a+1}"]
+    return [f"PDC×{x}" for x in r]+[f"PDC×{b}",f"PDC×{b}",f"PDC×{min(b,a+1)}"]
 def wk_aide(aid,a,b):
     r=[min(b,round(a+1+i*(b-a-1)/4)) for i in range(5)]
     c=[f"aide {fm(aid)}×{r[i]}" for i in range(5)]
-    return c+[f"aide {fm(aid-5)}×{a+1}",f"aide {fm(aid-5)}×{a+2}",f"aide {fm(aid+5)}×{a+1}"]
+    return c+[f"aide {fm(aid-5)}×{min(b,a+1)}",f"aide {fm(aid-5)}×{min(b,a+2)}",f"aide {fm(aid+5)}×{min(b,a+1)}"]
 def E(n,s,a,b,rest,m,wk,x,cue,d=None,dn=0):
     e={"n":n,"s":s,"a":a,"b":b,"rest":rest,"m":m,"wk":wk,"x":x,"cue":cue}
     if dn: e["dn"]=1

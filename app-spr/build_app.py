@@ -42,11 +42,19 @@ def sym(id):
         c="#A8183A" if (y>380 and p["r"]) else "#FFFFFF" if y>280 and (spr or y>380) else "#EAD8DA" if (y>260 or not p["r"]) else "#BE4857"
         o+=f'<path fill="{c}" d="{p["d"]}"/>'
     return f'<symbol id="{id}" viewBox="10 20 744 452">{o}</symbol>'
-SYM=f'<svg width="0" height="0" style="position:absolute" aria-hidden="true">{sym("logo")}{sprite}</svg>'
+# logo D de l'en-tête : lockup d'origine sans illustration, A et E rouges (le symbole "logo" reste utilisé pour les icônes de l'app installée)
+def sym_d(id):
+    o=""
+    for i in (19,20,21,26,27,28,29,30,31):
+        t=' transform="translate(0 18)"' if i in (19,20,21) else ""
+        f_=' style="fill:var(--acc,#D2284A)"' if i in (26,31) else ' fill="#FFFFFF"'
+        o+=f'<path{f_}{t} d="{LG[i]["d"]}"/>'
+    return f'<symbol id="{id}" viewBox="176 296 420 176">{o}</symbol>'
+SYM=f'<svg width="0" height="0" style="position:absolute" aria-hidden="true">{sym("logo")}{sym_d("logo-d")}{sprite}</svg>'
 T=open("template.html",encoding="utf-8").read()
 import os
 DICT=json.load(open("dict.json",encoding="utf-8")) if os.path.exists("dict.json") else {}
 if os.path.exists("dict_extra.json"):
     for k,v in json.load(open("dict_extra.json",encoding="utf-8")).items(): DICT.setdefault("en",{})[k]=v
-out=T.replace("/*SYMBOLS*/",SYM).replace("/*DATA*/","const DATA="+json.dumps(DATA,ensure_ascii=False,separators=(",",":"))+";\nconst DICT="+json.dumps(DICT,ensure_ascii=False,separators=(",",":"))+";")
+out=T.replace("/*ACT_URL*/''",json.dumps(os.environ.get("SPR_ACT_URL","")).replace(chr(34),"'")).replace("/*SYMBOLS*/",SYM).replace("/*DATA*/","const DATA="+json.dumps(DATA,ensure_ascii=False,separators=(",",":"))+";\nconst DICT="+json.dumps(DICT,ensure_ascii=False,separators=(",",":"))+";")
 open("index.html","w",encoding="utf-8").write(out); print(len(out)//1024,"Ko")
